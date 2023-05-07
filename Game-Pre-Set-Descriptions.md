@@ -4,5 +4,22 @@ The `Game` button allows players to choose from a group of games with options al
 2. Once selected, the `preSetRoutine` is called to configure many of the settings for the game.
    * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the `settingsArray`, `settingsDeckArray`, and `displayArray` properties.
    * Then, the routine loops those same arrays on the selected game widget to set up the new properties.
-   * 
-3. Finally, the routine does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
+   * The called routine then calls two other routines. These are used to further refine a few specific settings that do not easily fall within other groupings. Each game widget can have a `preSetExceptionsRoutine` on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `restorePreSetExceptions` routine. 
+3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
+
+The reminder of this entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. Few of these are required and some only appear on a few game widgets and some appear on many.
+
+### css
+This just gives the widgets their color and text size so they are visible in the editor.
+
+### text
+This is the text that is displayed on the widget itself, but more importantly, this is how the name of the game will appear to the players in the drop-down menu when the `Game` button is pressed.
+
+### displayArray
+This is one of three arrays used to set-up the room. The entries in this array do not appear on the `Decks & Players` button or the `Visuals & Other` button that appear as Options in the bottom-right corner of the screen. These are custom settings created for specific buttons and other widgets.  A 0 means the widget is not displayed by default and a 1 means that it is displayed.
+
+* playerAidButton - _Default: not displayed_. When activated, causes a button to appear in the upper-right corner of the screen. The button allows players to individually toggle on and off player aids for that game. More information about player aids is available on the Buttons page.
+* soloSortButton - _Default: not displayed_. When activated, causes a button to appear below the `Sort` button. This is only used in the Doppelkopf game as way to sort cards appropriately when the contract is a solo variation.
+* reverseSortButton - _Default: not displayed_. When activated, causes a button to appear below the `Sort` button. This is only used in a couple of Jass games when some contracts call for the rank order of cards to be inverted. For example, 6 is high and Ace is low.
+* doppelLabel - _Default: not displayed_. When activated, causes a text widget to appear below and to the right of the `Recall & Shuffle` button. Only used in the Doppelkopf game as a way to remind players of when certain announcements must be made.
+* transferScoreButton - _Default: displayed_. Causes a button to appear in the bottom-left of the screen. This is used to transfer scores from the temporary (small) scoreboard to the main (large) scoreboard.
