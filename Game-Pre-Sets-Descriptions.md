@@ -121,7 +121,7 @@ TBD
 ### trumpIndicator
 **Optional**. When true, this is used to display a pop-up warning to players when the "Add Card Points" button has been pressed but the trump indicator widget is "".
 
-### preSetExceptionRoutine
+### preSetExceptionsRoutine
 TBD
 
 ### scoreExceptionsRoutine
@@ -130,7 +130,7 @@ TBD
 ### sortExceptionsRoutine
 TBD
 
-### sortPreExceptionRoutine
+### sortPreExceptionsRoutine
 TBD
 
 ### takeRoutine
