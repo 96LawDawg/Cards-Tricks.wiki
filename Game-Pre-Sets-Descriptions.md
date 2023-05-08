@@ -6,7 +6,7 @@ Various widgets (blue and white, maintained off-screen) are used to configure pr
 **Mandatory**. This just gives the widgets their color and text size so they are visible in the editor.
 
 ### text
-**Mandatory**. This is the text that is displayed on the widget itself, but more importantly, this is how the name of the game will appear to the players in the drop-down menu when the [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#displayarray) button is pressed.
+**Mandatory**. This is the text that is displayed on the widget itself, but more importantly, this is how the name of the game will appear to the players in the drop-down menu when the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Button-Descriptions#presetsbutton) button is pressed.
 
 # Custom Properties
 
