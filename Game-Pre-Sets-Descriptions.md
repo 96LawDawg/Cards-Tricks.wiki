@@ -4,10 +4,10 @@ The `Game` button allows players to choose from a group of games with options al
 2. Once selected, the `preSetRoutine` is called to configure many of the settings for the game.
    * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the [_settingsArray_](#settingsArray), [_settingsDecksArray_](#settingsDecksArray), and [_displayArray_](#displayArray) objects.
    * Then, the routine loops those same arrays on the selected game widget to set up the new properties.
-   * The called routine then calls two other routines. These are used to further refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](#preSetExceptionsRoutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
+   * The called routine then calls another routine used to refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](#preSetExceptionsRoutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
 
-The reminder of this entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. A few of these are required on all games, some only appear on a few game widgets, and some appear with different variations on many games.
+The reminder of this entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. The [_Default Properties_](#DefaultProperties) are required on all games. some only appear on a few game widgets, and some appear with different variations on many games.
 
 # Default Properties
 
