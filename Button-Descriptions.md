@@ -47,4 +47,7 @@ _Items_
 
 This button opens (and closes) a small "tray" with several icons. Only the player clicking the button can see the menu. This area is intended to provide a space-friendly way to allow the addition of game-specific icons. There are multiple icons and 2 buttons available. The use of the icons and buttons is described in the metadata for the game. To add your own icon, copy one of the existing holders (recursively) and move it to an available spot on the tray. Ensure the `dropTarget` property on the holder matches the number at the end of the `id` and also matches the `item` property on the widget. Change the widget as needed to make it the appropriate color (which will change when it is dragged out of its holder unless you copy one of the suit icon holders). Also make sure the widget has the `itemMarker` property set to true. This widgets are managed through a cloning system so the original widget remains in place and a clone is dragged out by the player. When the pieces are returned to the tray, they are simply deleted.
 
-using simply create it, make its parent `actionsBox`, and add an explanation of what the button does in the metadata.
+### messageButton
+_Message_
+
+This button opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. 
