@@ -19,6 +19,12 @@ _Reset Scores_
 
 This button is intended to be used after a game is over if players want to start another round of the same game. It is also used during testing of new games. This button does the following:
 
+1. It erases all existing score values on all seats and scoreboards.
+2. Sets the trick count display (below `Recall & Shuffle` button) to 0.
+3. Resets all bid information, the trump indicator, the declarer indicator, the variable team widgets, and the turn indicator.
+4. Removes all items taken from the Items tray and placed in the room.
+5. If the game has a default pre-set trump, that is set.
+
 ### settings
 _Visuals & Other_
 
