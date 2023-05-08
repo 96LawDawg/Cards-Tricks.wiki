@@ -48,3 +48,8 @@ As you can see from the information provided it, it is possible to create widget
 
 ### roundsTemp
 **Optional**. This is an array of values that are displayed as the rounds on the temporary scoreboard. By default, the only entry is "Card Points."
+
+### settingsArray
+**Optional**. This is another of the three objects consisting of a series of arrays used to set-up the room. The arrays in this object correspond directly to the options in the `Visuals & Other` button in the bottom-right corner of the screen. The 0 index of the array is the name of the property on the "settings" widget. The next value in the array is etiher true or false. New game type widgets only need to include a `displayArray` property when changing a value from the default.
+
+* capturedHolder - _Default: false_. 
