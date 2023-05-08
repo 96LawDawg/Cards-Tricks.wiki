@@ -4,7 +4,7 @@ The `Game` button allows players to choose from a group of games with options al
 2. Once selected, the `preSetRoutine` is called to configure many of the settings for the game.
    * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the [_settingsArray_](#settingsArray), [_settingsDecksArray_](#settingsDecksArray), and [_displayArray_](#displayArray) objects.
    * Then, the routine loops those same arrays on the selected game widget to set up the new properties.
-   * The called routine then calls two other routines. These are used to further refine a few specific settings that do not easily fall within other groupings. Each game widget can have a `preSetExceptionsRoutine` on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `restorePreSetExceptions` routine. 
+   * The called routine then calls two other routines. These are used to further refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](#preSetExceptionsRoutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
 
 The reminder of this entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. A few of these are required on all games, some only appear on a few game widgets, and some appear with different variations on many games.
@@ -111,7 +111,7 @@ As you can see from the information provided it, it is possible to create widget
 **Optional**. Used as the available faces on the "trump" widget in the lower-left of the screen. By default, the faces are "", clubs, diamonds, hearts, spades, and "No Trump". The faces of the widget can be changed as needed for each game type. Changing this will not change the options available to players using the bid buttons but may interfere with certain automatic scorekeeping routines.
 
 ### transferButtonReturn
-TBD
+**Optional**. Used only in connection with [_transferExceptionsRoutine_](#transferExceptionsRoutine). If true, after the `Transfer Score` button is pressed, only the routine on the game widget will be used. The normal routine on the button will not run. If false, the routine on the game widget will activate first, then the normal routine on the button will run. 
 
 ### trumps
 **Optional**. Used to automatically set the trump indicator widget to a certain suit when a game always has a set trump suit. Possible values are 1 for clubs, 2 for diamonds, 3 for hearts, and 4 for spades. Note that these values correspond to the "activeFace" of the trump widget and "suit" property in the "cardType". 
@@ -120,7 +120,7 @@ TBD
 **Optional**. When true, this is used to display a pop-up warning to players when the "Add Card Points" button has been pressed but the trump indicator widget is "".
 
 ### preSetExceptionsRoutine
-TBD
+**Optional**. When not null, this routine is activated when the player chooses a game pre-set using the `Game` button. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the "preSetExceptionsRoutine" located there.
 
 ### scoreExceptionsRoutine
 TBD
