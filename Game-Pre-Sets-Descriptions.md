@@ -9,11 +9,15 @@ The `Game` button allows players to choose from a group of games with options al
 
 The reminder of this entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. A few of these are required on all games, some only appear on a few game widgets, and some appear with different variations on many games.
 
+# Default Properties
+
 ### css
 **Mandatory**. This just gives the widgets their color and text size so they are visible in the editor.
 
 ### text
 **Mandatory**. This is the text that is displayed on the widget itself, but more importantly, this is how the name of the game will appear to the players in the drop-down menu when the `Game` button is pressed.
+
+# Custom Properties
 
 ### autoTeam
 **Optional**. In games with variable partnerships, setting this to true will cause the team identifier (the small black, white, and red square near the seat) to automatically switch to the next letter for the first player to play a trick. This is only appropriate when the declarer or bid winner is always the first to play a card.
@@ -118,6 +122,8 @@ As you can see from the information provided it, it is possible to create widget
 
 ### trumpIndicator
 **Optional**. When true, this is used to display a pop-up warning to players when the "Add Card Points" button has been pressed but the trump indicator widget is "".
+
+# Custom Routines
 
 ### dealRoutine
 **Optional**. When not null, this routine is activated when the player presses the `Deal` button. No games currently use this.
