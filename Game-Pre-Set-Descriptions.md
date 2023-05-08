@@ -25,7 +25,7 @@ The reminder of this entry describes each property (as listed in the order displ
 **Optional**. For games that require certain cards to be displayed face-up after they are taken in tricks, this object can be used to automatically move those cards to the small display at each seat showing captured cards. This happens as soon as the "Take" button is pressed. The object consists of 3 arrays. The first array should either be blank or have a single entry `"all". If set to "all", the second and third arrays are ignored. If blank, then the cards and suits specified in the second and third arrays will be moved to the captured cards display. The second array is used to list individual cards by their cardType. For example, "C 01" is the ace of clubs and "H 3Q" is the queen of hearts. Finally, entire suits can be specified in the third array using the values of 1 for clubs, 2 for diamonds, 3 for spades, and 4 for hearts. The second and third arrays can be used simultaneously.
 
 ### displayArray
-**Optional**. This is one of three objects consisting of a series of arrays used to set-up the room. The arrays in this object do not appear on the `Decks & Players` button or the `Visuals & Other` button that appear as Options in the bottom-right corner of the screen. These are custom settings created for specific buttons and other widgets often for a single game. The 0 index of the array is the actual name of the widget in the room that is to be turned on or off. The next value in the array is etiher 0 or 1. A 0 means the widget is not displayed by default and a 1 means that it is displayed. The following values are processed by the "Default" widget. New game type widgets only need to include a `displayArray` property when changing a value from the default. It is also possible to add new values; see the end of this entry for an explanation.
+**Optional**. This is one of three objects consisting of a series of arrays used to set up the room. The arrays in this object do not appear on the `Decks & Players` button or the `Visuals & Other` button that appear as Options in the bottom-right corner of the screen. These are custom settings created for specific buttons and other widgets often for a single game. The 0 index of the array is the actual name of the widget in the room that is to be turned on or off. The next value in the array is etiher 0 or 1. A 0 means the widget is not displayed by default and a 1 means that it is displayed. The following values are processed by the "Default" widget. New game type widgets only need to include a `displayArray` property when changing a value from the default. It is also possible to add new values; see the end of this entry for an explanation.
 
 * playerAidButton - _Default: not displayed_. When activated, causes a button to appear in the upper-right corner of the screen. The button allows players to individually toggle on and off player aids for that game. More information about player aids is available on the Buttons page.
 * soloSortButton - _Default: not displayed_. When activated, causes a button to appear below the `Sort` button. This is only used in the Doppelkopf game as way to sort cards appropriately when the contract is a solo variation.
@@ -50,7 +50,7 @@ As you can see from the information provided it, it is possible to create widget
 **Optional**. This is an array of values that are displayed as the rounds on the temporary scoreboard. By default, the only entry is "Card Points."
 
 ### settingsArray
-**Optional**. This is another of the three objects consisting of a series of arrays used to set-up the room. The arrays in this object correspond directly to the options in the `Visuals & Other` button in the bottom-right corner of the screen. The 0 index of the array is the name of the property on the "settings" widget. The next value in the array is etiher true or false. New game type widgets only need to include a `displayArray` property when changing a value from the default.
+**Optional**. This is another of the three objects consisting of a series of arrays used to set up the room. The arrays in this object correspond directly to the options in the `Visuals & Other` button in the bottom-right corner of the screen. The 0 index of the array is the name of the property on the "settings" widget. The next value in the array is either true or false. New game type widgets only need to include a `settingsyArray` property when changing a value from the default.
 
 * capturedHolder - _Default: false_. When true, displays a mini-holder on top of the main holder by the seat. The holder can be used to display captured cards. Using the `capturedArray` property, designated cards can be automatically moved to the holder. Or cards can be manually placed there. The cards are spread out and re-sized so as to maximize their visibility. When false, the holder is not displayed.
 * centerFace - _Default: true_. When true, cards dropped in the main center holder are displayed face up.  When false, they are displayed face down.
@@ -65,3 +65,24 @@ As you can see from the information provided it, it is possible to create widget
 * showScore - _Default: true_. When true, the main (large) scoreboard on the left side of the screen is displayed. When false, the scoreboard (along with the red and blue +/- buttons) is hidden.
 * showTricks - _Default: true_. When true, a scoreboard widget in the center-right of the screen is displayed showing the number of tricks taken by each player. The scoreboard is automatically increased by 1 for the player pressing the `Take` button. When false, the scoreboard is hidden, but the total number of tricks (the total number of times the `Take` button has been pressed during the current round) is always displayed just below the `Recall & Shuffle` button.
 * turnDirection - _Default: true_. When true, the `Turn` button (and the automatic turn feature activated upon various events) moves clockwise. When false, the turn moves counterclockwise.
+
+### settingsDecksArray
+**Optional**. This is the third of the three objects consisting of a series of arrays used to set up the room. The arrays in this object correspond directly to the options in the `Decks & Players` button in the bottom-right corner of the screen. The 0 index of the array is the name of the property on the "settingsDecks" widget. The next value in the array is either a number, true, or false. New game type widgets only need to include a `settingsDecksArray` property when changing a value from the default.
+
+* cardCount - _Default: 13_. Sets the number of cards dealt to each player when the `Deal` button is pressed.
+* deckType - _Default: 0_. Works in connection with the "deckOptions" widget (hidden off screen on the right), and specifically the "decksArray" array. The following values are available: 0 = standard 52 card deck; 1 = two standard 52 card decks; 2 = tarot card deck; 3 = crow (similar to Rook) deck. Setting the property to one of those values will move those cards from an off screen holder to the main deck holder in the upper-right of the screen.
+* dummyHand - _Default: 0. When 0, no dummy hand is displayed. When 1, a dummy hand is used and the cards are face up. When 2, a dummy hand is used and the cards are face down. The dummy hand is always positioned at seat1, which is the seat in the bottom center of the screen closest to the hand. The dummy hand is a miniature holder with the cards spread out for maximum visibility. Any player can drag a card out of the dummy hand and play it to the appropriate holder. The dummy hand is included in the deal when the `Deal` button is pressed.
+* hideCards - _Default: 0_. When 0, all the cards available based on the selected `deckType` are part of the deck. Other possible values include 1-8, each of which is associated with the removal of certain cards as specified in the following table. Cards are removed based on the "order" property on each cardType. Selecting one of the non-0 values for this option removes all cards with the value, irrespective of suit.
+
+| Value  | Removed Cards  |
+| -----  | -------------- |
+| 1 |2|
+| 2 |2, 3|
+| 3 |2, 3, 4|
+| 4 |2 ,3, 4, 5|
+| 5 |2, 3, 4, 6|
+| 6 |2, 3, 4, 5, 6|
+| 7 |2, 3, 4, 5, 6, 7|
+| 8 |2, 3, 4, 5, 6, 7, 8|
+
+* hideCards - _Default: 0_.
