@@ -19,7 +19,7 @@ _Reset Scores_
 
 This button is intended to be used after a game is over if players want to start another round of the same game. It is also used during testing of new games. This button does the following:
 
-1. It erases all existing score values on all seats and scoreboards.
+1. Erases all existing score values on all seats and scoreboards.
 2. Sets the trick count display (below `Recall & Shuffle` button) to 0.
 3. Resets all bid information, the trump indicator, the declarer indicator, the variable team widgets, and the turn indicator.
 4. Removes all items taken from the Items tray and placed in the room.
@@ -37,3 +37,14 @@ This button is used to change a variety of game elements and mechanics. When the
 
 # During Play
 
+### actionsButton
+_Actions_
+
+This button opens (and closes) a small menu with several additional buttons. Only the player clicking the button can see the menu. This area is intended to provide a space-friendly way to allow the addition of game-specific buttons. There are 3 buttons available: `Show Hand`, `Show Bid`, and `Show Arrow`. The use of these buttons is described in the metadata for the game. To add your own button, simply create it, make its parent `actionsBox`, and add an explanation of what the button does in the metadata.
+
+### itemsButton
+_Items_
+
+This button opens (and closes) a small "tray" with several icons. Only the player clicking the button can see the menu. This area is intended to provide a space-friendly way to allow the addition of game-specific icons. There are multiple icons and 2 buttons available. The use of the icons and buttons is described in the metadata for the game. To add your own icon, copy one of the existing holders (recursively) and move it to an available spot on the tray. Ensure the `dropTarget` property on the holder matches the number at the end of the `id` and also matches the `item` property on the widget. Change the widget as needed to make it the appropriate color (which will change when it is dragged out of its holder unless you copy one of the suit icon holders). Also make sure the widget has the `itemMarker` property set to true. This widgets are managed through a cloning system so the original widget remains in place and a clone is dragged out by the player. When the pieces are returned to the tray, they are simply deleted.
+
+using simply create it, make its parent `actionsBox`, and add an explanation of what the button does in the metadata.
