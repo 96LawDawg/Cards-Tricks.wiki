@@ -7,7 +7,7 @@ The `Game` button allows players to choose from a group of games with options al
    * The called routine then calls two other routines. These are used to further refine a few specific settings that do not easily fall within other groupings. Each game widget can have a `preSetExceptionsRoutine` on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `restorePreSetExceptions` routine. 
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
 
-The reminder of this entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. Few of these are required and some only appear on a few game widgets and some appear on many.
+The reminder of this entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. A few of these are required on all games, some only appear on a few game widgets, and some appear with different variations on many games.
 
 ### css
 **Mandatory**. This just gives the widgets their color and text size so they are visible in the editor.
