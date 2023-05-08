@@ -46,11 +46,11 @@ As you can see from the information provided it, it is possible to create widget
 ### hintText
 **Optional**. This is text that is displayed when the player hovers over the name of the game to the right of the `Game` button. Must be in the format `"\"Text\\a\\a More text.\""` Use `\\a` to create a new line and `\\a\\a` to create a new line with a blank space.
 
-###optionsArray
+### optionsArray
 
 TBD
 
-###playerAidHeader1
+### playerAidHeader1
 
 TBD
 
