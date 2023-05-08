@@ -128,7 +128,7 @@ These routines activate when `CALL`ed by another routine in the room. When debug
 **Optional**. _Called by: `Recall & Shuffle`_. No games currently use this. It is available as a possible expansion option.
 
 ### resetRoutine
-**Optional**. _Called by: [_Reset Scores_](https://github.com/96LawDawg/Cards-Tricks/wiki/Button-Descriptions#resetscoresbutton)_. No games currently use this. It is available as a possible expansion option.
+**Optional**. _Called by: [_Reset Scores_](https://github.com/96LawDawg/Cards-Tricks/wiki/Button-Descriptions#resetscoresbutton)_. This routine is called as part of the overall resetting of the scores. For example, this is used in Coiffeur Jass to reset the specialized scoreboard used in that game.
 
 ### scoreExceptionsRoutine
 **Optional**. _Called by: `Add Card Points`_. This routine is called after the points are calculated using the normal button routine. For details about what information is available in this `CALL`ed routine, see `Add Card Points` button. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with either the variable `${result}` or `${points}`. They are equivalent. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Hearts, this routine is used to add the 13 points for value of the queen of spades to the player that captured that card.
