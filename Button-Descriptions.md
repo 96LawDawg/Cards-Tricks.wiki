@@ -82,3 +82,4 @@ Transfer Score
 Turn
 Sort
 Take
+Variable score buttons
