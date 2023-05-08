@@ -80,16 +80,16 @@ As you can see from the information provided it, it is possible to create widget
 * dummyHand - _Default: 0. When 0, no dummy hand is displayed. When 1, a dummy hand is used and the cards are face up. When 2, a dummy hand is used and the cards are face down. The dummy hand is always positioned at seat1, which is the seat in the bottom center of the screen closest to the hand. The dummy hand is a miniature holder with the cards spread out for maximum visibility. Any player can drag a card out of the dummy hand and play it to the appropriate holder. The dummy hand is included in the deal when the `Deal` button is pressed.
 * hideCards - _Default: 0_. When 0, all the cards available based on the selected `deckType` are part of the deck. Other possible values include 1-8, each of which is associated with the removal of certain cards as specified in the following table. Cards are removed based on the "order" property on each cardType. Selecting one of the non-0 values for this option removes all cards with the value, irrespective of suit.
 
-| Value  | Removed Cards  |
-| -----  | -------------- |
-| 1 |2|
-| 2 |2, 3|
-| 3 |2, 3, 4|
-| 4 |2 ,3, 4, 5|
-| 5 |2, 3, 4, 6|
-| 6 |2, 3, 4, 5, 6|
-| 7 |2, 3, 4, 5, 6, 7|
-| 8 |2, 3, 4, 5, 6, 7, 8|
+     | Value  | Removed Cards  |
+     | -----  | -------------- |
+     | 1 |2|
+     | 2 |2, 3|
+     | 3 |2, 3, 4|
+     | 4 |2 ,3, 4, 5|
+     | 5 |2, 3, 4, 6|
+     | 6 |2, 3, 4, 5, 6|
+     | 7 |2, 3, 4, 5, 6, 7|
+     | 8 |2, 3, 4, 5, 6, 7, 8|
 
 * jokerCount - _Default: 0_. When 0, no jokers are used. When set to 1, the black joker 1 is added to the deck. When set to 2, the red joker 2 is added. When set to 3, another black joker 1 is added. When set to 4, another red joker 2 is added.
 * seatCount - _Default: 4_. Sets the number of seats to display in the room. Seats are numbered sequentially from 1 to 8 clockwise starting with the bottom center seat. The specific seats that are selected for each `seatCount` are predetermined and cannot be changed. For a typical 4 player game, seats 1, 3, 5, and 7 are used. Changing the seat count forces all players out of existing seats and they must choose a seat again.
@@ -123,7 +123,7 @@ As you can see from the information provided it, it is possible to create widget
 **Optional**. When not null, this routine is activated when the player chooses a game pre-set using the `Game` button. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the "preSetExceptionsRoutine" located there.
 
 ### scoreExceptionsRoutine
-TBD
+**Optional**. When not null, this routine is activated when a player presses the `Add Card Points` button. This routine is called after the points are calculated using the normal button routine. For details about what information is available in this `CALL`ed routine, see `Add Card Points` button. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with either the variable `${result}` or `${points}`. They are equivalent. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Hearts, this routine is used to add the 13 points for value of the queen of spades to the player that captured that card.
 
 ### sortExceptionsRoutine
 **Optional**. When not null, this routine is activated when the player presses the `Sort` button. This routine is called **after** the normal sort (using the [_sort1_](#sort1) and [_sort2_](#sort2) properties) has been run. For example, this is used in the Jass games to sort the cards in the trump suit in a different way than the cards in the non-trump suits.
@@ -135,5 +135,4 @@ TBD
 **Optional**. When not null, this routine is activated when the player presses the `Take` button. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
 
 ### transferExceptionsRoutine
-TBD
-
+**Optional**. When not null, this routine is activated when a player presses the `Transfer Score` button. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the "Totals" row minus the "Card Points" row for each player into the current round on the main scoreboard.
