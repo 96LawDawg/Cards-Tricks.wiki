@@ -4,6 +4,7 @@ This page describes many of the key buttons (and other clickable widgets) availa
 
 ### preSetsButton
 _Game_
+
 The Game button allows players to choose from a group of games with options already pre-set. The Game button reloads most settings in the room based on the properties contained in widgets maintained off-screen. Pressing the Game button does several things.
 
 1. It dynamically builds a drop-down list for the player to choose from based on the `id` of the widgets with the property `"gameID": true`. In other words, it looks at all the off-screen blue and white widgets and lets the player choose one to load.
