@@ -14,7 +14,20 @@ The Game button allows players to choose from a group of games with options alre
    * The called routine then calls another routine used to refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#presetexceptionsroutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
 
+### resetScoresButton
+_Reset Scores_
 
+tbd
 
+### settings
+_Visuals & Other_
+
+tbd
+
+### settingsDecks
+_Decks & Players_
+
+tbd
 
 # During Play
+
