@@ -28,7 +28,7 @@ This button is intended to be used after a game is over if players want to start
 ### settings
 _Visuals & Other_
 
-This button is used to change a variety of visual aspects of the game. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, `changeRoutine` for that setting are immediately activated when the player confirms their choices. 
+This button is used to change a variety of visual aspects of the game. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, `changeRoutine` for that setting are immediately activated when the player confirms their choices. The details of what each setting do are described in [_settingsArray_].
 
 ### settingsDecks
 _Decks & Players_
