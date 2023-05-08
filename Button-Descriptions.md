@@ -17,7 +17,7 @@ The Game button allows players to choose from a group of games with options alre
 ### resetScoresButton
 _Reset Scores_
 
-tbd
+This button is intended to be used after a game is over if players want to start another round of the same game. It is also used during testing of new games. This button does the following:
 
 ### settings
 _Visuals & Other_
