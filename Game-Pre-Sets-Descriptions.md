@@ -125,29 +125,31 @@ As you can see from the information provided it, it is possible to create widget
 
 # Custom Routines
 
+These routines activate when `CALL`ed by another routine in the room. When debugging the room, you will get an error notification if the main routine calls one of these routines and it does not exist. That is not a problem; that is just how VTT indicates there was no routine being called.
+
 ### dealRoutine
-**Optional**. When not null, this routine is activated when the player presses the `Deal` button. No games currently use this.
+**Optional**. _Called by: `Deal`_. No games currently use this. It is available as a possible expansion option.
 
 ### preSetExceptionsRoutine
-**Optional**. When not null, this routine is activated when the player chooses a game pre-set using the `Game` button. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the "preSetExceptionsRoutine" located there.
+**Optional**. _Called by: `Game` (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the "preSetExceptionsRoutine" located there.
 
 ### recallRoutine
-**Optional**. When not null, this routine is activated when the player presses the `Recall & Shuffle` button. No games currently use this.
+**Optional**. _Called by: `Recall & Shuffle`_. No games currently use this. It is available as a possible expansion option.
 
 ### scoreExceptionsRoutine
-**Optional**. When not null, this routine is activated when a player presses the `Add Card Points` button. This routine is called after the points are calculated using the normal button routine. For details about what information is available in this `CALL`ed routine, see `Add Card Points` button. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with either the variable `${result}` or `${points}`. They are equivalent. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Hearts, this routine is used to add the 13 points for value of the queen of spades to the player that captured that card.
+**Optional**. _Called by: `Add Card Points`_. This routine is called after the points are calculated using the normal button routine. For details about what information is available in this `CALL`ed routine, see `Add Card Points` button. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with either the variable `${result}` or `${points}`. They are equivalent. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Hearts, this routine is used to add the 13 points for value of the queen of spades to the player that captured that card.
 
 ### sortExceptionsRoutine
-**Optional**. When not null, this routine is activated when the player presses the `Sort` button. This routine is called **after** the normal sort (using the [_sort1_](#sort1) and [_sort2_](#sort2) properties) has been run. For example, this is used in the Jass games to sort the cards in the trump suit in a different way than the cards in the non-trump suits.
+**Optional**. _Called by: `Sort`_. This routine is called **after** the normal sort (using the [_sort1_](#sort1) and [_sort2_](#sort2) properties) has been run. For example, this is used in the Jass games to sort the cards in the trump suit in a different way than the cards in the non-trump suits.
 
 ### sortPreExceptionsRoutine
-**Optional**. When not null, this routine is activated when the player presses the `Sort` button. This routine is called **before** the normal sort has been run. For example, this is used in the Mighty to specify how the Might and Ripper cards should be sorted as that depends on what suit is set as trumps.
+**Optional**. _Called by: `Sort`_. This routine is called **before** the normal sort has been run. For example, this is used in the Mighty to specify how the Might and Ripper cards should be sorted as that depends on what suit is set as trumps.
 
 ### takeRoutine
-**Optional**. When not null, this routine is activated when the player presses the `Take` button. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
+**Optional**. _Called by: `Take`_. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
 
 ### transferExceptionsRoutine
-**Optional**. When not null, this routine is activated when a player presses the `Transfer Score` button. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the "Totals" row minus the "Card Points" row for each player into the current round on the main scoreboard.
+**Optional**. _Called by: `Transfer Score`_. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the "Totals" row minus the "Card Points" row for each player into the current round on the main scoreboard.
 
 ### turnRoutine
-**Optional**. When not null, this routine is activated when the player presses the `Turn` button. No games currently use this.
+**Optional**. _Called by: `Turn`_. No games currently use this. It is available as a possible expansion option.
