@@ -73,3 +73,12 @@ This button recalls and shuffles all cards that are part of the game being playe
 3. Erases the activity log.
 4. Sets the `currentRound` property on the main scoreboard to the next value (if appropriate for the game) and also resets the "currentRound" property of the temporary scoreboard to 0.
 5. Erases any cloned cards being displayed as a result of pressing the `Show Hand` button.
+
+
+
+Still need:
+Add Card Points
+Transfer Score
+Turn
+Sort
+Take
