@@ -104,7 +104,7 @@ As you can see from the information provided it, it is possible to create widget
 ### sort1
 **Optional**. Used as the primary sort key when the `Sort` button is pressed. This value should correspond to the appropriate property on the deck being used.
 
-### sort1
+### sort2
 **Optional**. Used as the secondary sort key when the `Sort` button is pressed. This value should correspond to the appropriate property on the deck being used.
 
 ### trumpFaces
@@ -126,13 +126,13 @@ As you can see from the information provided it, it is possible to create widget
 TBD
 
 ### sortExceptionsRoutine
-TBD
+**Optional**. When not null, this routine is activated when the player presses the `Sort` button. This routine is called **after** the normal sort (using the [_sort1_](#sort2) and [_sort2_](#sort2) properties) has been run. For example, this is used in the Jass games to sort the cards in the trump suit in a different way than the cards in the non-trump suits.
 
 ### sortPreExceptionsRoutine
-TBD
+**Optional**. When not null, this routine is activated when the player presses the `Sort` button. This routine is called **before** the normal sort has been run. For example, this is used in the Mighty to specify how the Might and Ripper cards should be sorted as that depends on what suit is set as trumps.
 
 ### takeRoutine
-TBD
+**Optional**. When not null, this routine is activated when the player presses the `Take` button. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
 
 ### transferExceptionsRoutine
 TBD
