@@ -91,3 +91,9 @@ As you can see from the information provided it, it is possible to create widget
 * teamScore - _Default: false_. When true, players are assigned partnerships (North-South, East-West) that are displayed on the scoreboard and used when calculating scores. When false, each player's score is separately displayed (and separately calculated unless "variableScore" is true).
 * tempScore - _Default: false_. When true, shows a small scoreboard in the lower-left. This is used to automatically count card points and manually enter bonuses, announcements, declarations or other things related to scoring. Depending on the game, some of this may be automated. But the main point of this scoreboard is to have a place to display the point value of cards captured in tricks for point-trick games. The entries that are available for display on this scoreboard are set using [_roundsTemp_](#roundsTemp). When false, the temporary scoreboard is not displayed.
 * variableScore - _Default: false_. When true, shows small black, red, and white squares near each seat. Possible values on the widget are A, B, C, D. Players can click the widget to cycle through the options. This is used during games with variable partnerships to indicate who the partners are. This could be 1 vs 3, or 2 vs 2, or any other combination available with 4 letters. It does not matter which letters are which so long as each group of partners match. When the `Add Card Points` button is pressed, scores are calculated based on the letter groupings. When false, the letter widgets are not displayed.
+
+### sort1
+**Optional**. Used as the primary sort key when the `Sort` button is pressed. This value should correspond to the appropriate property on the deck being used.
+
+### sort1
+**Optional**. Used as the secondary sort key when the `Sort` button is pressed. This value should correspond to the appropriate property on the deck being used.
