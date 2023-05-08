@@ -42,6 +42,15 @@ _Actions_
 
 This button opens (and closes) a small menu with several additional buttons. Only the player clicking the button can see the menu. This area is intended to provide a space-friendly way to allow the addition of game-specific buttons. There are 3 buttons available: `Show Hand`, `Show Bid`, and `Show Arrow`. The use of these buttons is described in the metadata for the game. To add your own button, simply create it, make its parent `actionsBox`, and add an explanation of what the button does in the metadata.
 
+### dealButton
+_Deal_
+
+This button `MOVE`s cards from `deckHolder` to each seat. If the player has already pressed the `Sort` button once and selected a preference, then the cards will also be sorted for that player. Various aspects of the button are highly customizable on the game widgets. Options include:
+
+1. Setting trumps to a pre-defined suit using the [_trumps_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#trumps) property.
+2. Dealing to a dummy hand using the "dummyHand" value in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsdecksarray) object.
+3. Adding other customized behavior with a [_dealRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#dealroutine).
+
 ### itemsButton
 _Items_
 
