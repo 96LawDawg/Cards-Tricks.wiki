@@ -8,13 +8,11 @@ The Game button allows players to choose from a group of games with options alre
 
 1. It dynamically builds a drop-down list for the player to choose from based on the `id` of the widgets with the property `"gameID": true`. In other words, it looks at all the off-screen blue and white widgets and lets the player choose one to load.
 2. Once selected, the `preSetRoutine` is called to configure many of the settings for the game.
-   * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the [_settingsArray_](#settingsArray), [_settingsDecksArray_](#settingsDecksArray), and [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#displayarray) objects.
+   * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsarray), [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsdecksarray), and [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#displayarray) objects.
    * Then, the routine loops those same arrays on the selected game widget to set up the new properties.
-   * The called routine then calls another routine used to refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](#preSetExceptionsRoutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
+   * The called routine then calls another routine used to refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#presetexceptionsroutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
 
-
-https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#displayarray
 
 
 
