@@ -46,6 +46,12 @@ As you can see from the information provided it, it is possible to create widget
 ### hintText
 **Optional**. This is text that is displayed when the player hovers over the name of the game to the right of the `Game` button. Must be in the format `"\"Text\\a\\a More text.\""` Use `\\a` to create a new line and `\\a\\a` to create a new line with a blank space.
 
+###optionsArray
+TBD
+
+###playerAidHeader1
+TBD
+
 ### roundsTemp
 **Optional**. This is an array of values that are displayed as the rounds on the temporary scoreboard. By default, the only entry is "Card Points."
 
@@ -104,5 +110,30 @@ As you can see from the information provided it, it is possible to create widget
 ### trumpFaces
 **Optional**. Used as the available faces on the "trump" widget in the lower-left of the screen. By default, the faces are "", clubs, diamonds, hearts, spades, and "No Trump". The faces of the widget can be changed as needed for each game type. Changing this will not change the options available to players using the bid buttons but may interfere with certain automatic scorekeeping routines.
 
+### transferButtonReturn
+TBD
+
+### trumps
+**Optional**. Used to automatically set the trump indicator widget to a certain suit when a game always has a set trump suit. Possible values are 1 for clubs, 2 for diamonds, 3 for hearts, and 4 for spades. Note that these values correspond to the "activeFace" of the trump widget and "suit" property in the "cardType". 
+
 ### trumpIndicator
 **Optional**. When true, this is used to display a pop-up warning to players when the "Add Card Points" button has been pressed but the trump indicator widget is "".
+
+### preSetExceptionRoutine
+TBD
+
+### scoreExceptionsRoutine
+TBD
+
+### sortExceptionsRoutine
+TBD
+
+### sortPreExceptionRoutine
+TBD
+
+### takeRoutine
+TBD
+
+### transferExceptionsRoutine
+TBD
+
