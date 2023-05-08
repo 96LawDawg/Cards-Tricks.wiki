@@ -2,7 +2,7 @@ The `Game` button allows players to choose from a group of games with options al
 
 1. It dynamically builds a drop-down list for the player to choose from based on the `id` of the widgets with the property `"gameID": true`. In other words, it looks at all the blue and white widgets and lets the player choose one to load.
 2. Once selected, the `preSetRoutine` is called to configure many of the settings for the game.
-   * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the `settingsArray`, `settingsDeckArray`, and `displayArray` properties.
+   * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the `settingsArray`, `settingsDeckArray`, and `displayArray` objects.
    * Then, the routine loops those same arrays on the selected game widget to set up the new properties.
    * The called routine then calls two other routines. These are used to further refine a few specific settings that do not easily fall within other groupings. Each game widget can have a `preSetExceptionsRoutine` on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `restorePreSetExceptions` routine. 
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
@@ -10,13 +10,16 @@ The `Game` button allows players to choose from a group of games with options al
 The reminder of this entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. Few of these are required and some only appear on a few game widgets and some appear on many.
 
 ### css
-This just gives the widgets their color and text size so they are visible in the editor.
+**Mandatory**. This just gives the widgets their color and text size so they are visible in the editor.
 
 ### text
-This is the text that is displayed on the widget itself, but more importantly, this is how the name of the game will appear to the players in the drop-down menu when the `Game` button is pressed.
+**Mandatory**. This is the text that is displayed on the widget itself, but more importantly, this is how the name of the game will appear to the players in the drop-down menu when the `Game` button is pressed.
+
+### autoTeam
+**Optional**. 
 
 ### displayArray
-This is one of three arrays used to set-up the room. The entries in this array do not appear on the `Decks & Players` button or the `Visuals & Other` button that appear as Options in the bottom-right corner of the screen. These are custom settings created for specific buttons and other widgets.  A 0 means the widget is not displayed by default and a 1 means that it is displayed. The name that appears below and in the array is the actual name of the widget in the room that is to be turned on or off.
+**Optional**. This is one of three objects consisting of a series of arrays used to set-up the room. The arrays in this object do not appear on the `Decks & Players` button or the `Visuals & Other` button that appear as Options in the bottom-right corner of the screen. These are custom settings created for specific buttons and other widgets often for a single game. The 0 index of the array is the actual name of the widget in the room that is to be turned on or off. The next value in the array is etiher 0 or 1. A 0 means the widget is not displayed by default and a 1 means that it is displayed. The following values are accepted (but new ones can be added; see the end of this entry).
 
 * playerAidButton - _Default: not displayed_. When activated, causes a button to appear in the upper-right corner of the screen. The button allows players to individually toggle on and off player aids for that game. More information about player aids is available on the Buttons page.
 * soloSortButton - _Default: not displayed_. When activated, causes a button to appear below the `Sort` button. This is only used in the Doppelkopf game as way to sort cards appropriately when the contract is a solo variation.
@@ -29,4 +32,13 @@ This is one of three arrays used to set-up the room. The entries in this array d
 * mightyWidgets - _Default: not displayed_. When activated, causes two other indicator widgets to appear in the lower-left of the screen. Only used in the Might game as a way to indicate which card suit is the Mighty and which is the Ripper.
 * trackTrickBack - _Default: not displayed_. When activated, causes the 3x3 grid used in the Tracktrick games to appear in the lower-right of the screen. Nine cards and a couple of buttons are also linked to the grid and used only in that game.
 
-As you can see from the information provided it, it is possible to create widgets that serve only a single game or a limited subset of games. To implement this, simply add the widget to the room then add the name of the widget and the value 0 to the `displayArray` in the default widget. Finally, add the same (except change the value to 1) for the new game's widget.
+As you can see from the information provided it, it is possible to create widgets that serve only a single game or a limited subset of games. To implement this, simply add the widget to the room then add the name of the widget and the value 0 to the `displayArray` in the default widget. Finally, add the same (except change the value to 1) for the new game's widget. If more than one widget is needed, generally you only need to list one of them in the array and make the other widgets children of the listed one. That may not work in all circumstances.  Finally, if the added widget is a holder, remember that even though the scale of the widget is 0 when it is not displayed, objects matching the `dropTarget` of the holder can still be dropped into the invisible widget. So you will need to manage that through some other mechanism.
+
+### gameID
+**Mandatory**. Must be set to true. This is used by the `Game` button to select widgets to be listed in the drop-down menu.
+
+### hintText
+**Optional**. This is text that is displayed when the player hovers over the name of the game to the right of the `Game` button. Must be in the format `"\"Text\\a\\a More text.\""` Use `\\a` to create a new line and `\\a\\a` to create a new line with a blank space.
+
+### roundsTemp
+**Optional**. This is an array of values that are displayed as the rounds on the temporary scoreboard. By default, the only entry is "Card Points."
