@@ -42,6 +42,8 @@ _Actions_
 
 This button opens (and closes) a small menu with several additional buttons. Only the player clicking the button can see the menu. This area is intended to provide a space-friendly way to allow the addition of game-specific buttons. There are 3 buttons available: `Show Hand`, `Show Bid`, and `Show Arrow`. The use of these buttons is described in the metadata for the game. To add your own button, simply create it, make its parent `actionsBox`, and add an explanation of what the button does in the metadata.
 
+One comment about the `Show Hand` button. When that it pressed, it activates a small mini-holder that is displayed over the seat of the player pressing the button. The cards in that mini-holder are sorted (although perhaps not exactly in the same way as the player's actual hand). The cards in that mini-holder are clones of the actual cards and they cannot be moved or interacted with in any way. As cards are removed or added to the player's hand, cloned copies are added or removed to the mini-holder. The clones are deleted when the [_Recall & Shuffle_](#recallButton) is pressed.
+
 ### dealButton
 _Deal_
 
@@ -60,3 +62,14 @@ This button opens (and closes) a small "tray" with several icons. Only the playe
 _Message_
 
 This button opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_optionsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#optionsarray) object.  Whether the full message or simply a comment that the player has entered a message appears is controlled by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsarray) object on the game widget.
+
+### recallButton
+_Recall & Shuffle_
+
+This button recalls and shuffles all cards that are part of the game being played. It also cleans up the room to prepare for the next round by taking a number of additional actions:
+
+1. Sets the trick count display (below `Recall & Shuffle` button) to 0.
+2. Resets all bid information, the trump indicator, the declarer indicator, the variable team widgets, and the turn indicator.
+3. Erases the activity log.
+4. Sets the `currentRound` property on the main scoreboard to the next value (if appropriate for the game) and also resets the "currentRound" property of the temporary scoreboard to 0.
+5. Erases any cloned cards being displayed as a result of pressing the `Show Hand` button.
