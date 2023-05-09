@@ -9,9 +9,9 @@ The Game button allows players to choose from a group of games with options alre
 
 1. It dynamically builds a drop-down list for the player to choose from based on the `id` of the widgets with the property `"gameID": true`. In other words, it looks at all the off-screen blue and white widgets and lets the player choose one to load.
 2. Once selected, the `preSetRoutine` is called to configure many of the settings for the game.
-   * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsarray), [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsdecksarray), and [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#displayarray) objects.
+   * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray), [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray), and [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) objects.
    * Then, the routine loops those same arrays on the selected game widget to set up the new properties.
-   * The called routine then calls another routine used to refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#presetexceptionsroutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
+   * The called routine then calls another routine used to refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#presetexceptionsroutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
 
 ### resetScoresButton
@@ -28,12 +28,12 @@ This button is intended to be used after a game is over if players want to start
 ### settings
 _Visuals & Other_
 
-This button is used to change a variety of visual aspects of the game. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsarray). In addition to those `changeRoutine`s, clicking the button also displays player aids and the `Message` button, if appropriate.
+This button is used to change a variety of visual aspects of the game. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray). In addition to those `changeRoutine`s, clicking the button also displays player aids and the `Message` button, if appropriate.
 
 ### settingsDecks
 _Decks & Players_
 
-This button is used to change a variety of game elements and mechanics. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsdecksarray). In addition to those `changeRoutine`s, clicking the button also displays player aids and the `Message` button, if appropriate.
+This button is used to change a variety of game elements and mechanics. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray). In addition to those `changeRoutine`s, clicking the button also displays player aids and the `Message` button, if appropriate.
 
 # During Play
 
@@ -49,9 +49,9 @@ _Deal_
 
 This button `MOVE`s cards from `deckHolder` to each seat. If the player has already pressed the `Sort` button once and selected a preference, then the cards will also be sorted for that player. Various aspects of the button are highly customizable on the game widgets. Options include:
 
-1. Setting trumps to a pre-defined suit using the [_trumps_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#trumps) property.
-2. Dealing to a dummy hand using the "dummyHand" value in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsdecksarray) object.
-3. Adding other customized behavior with a [_dealRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#dealroutine).
+1. Setting trumps to a pre-defined suit using the [_trumps_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps) property.
+2. Dealing to a dummy hand using the "dummyHand" value in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
+3. Adding other customized behavior with a [_dealRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#dealroutine).
 
 ### itemsButton
 _Items_
@@ -61,7 +61,7 @@ This button opens (and closes) a small "tray" with several icons. Only the playe
 ### messageButton
 _Message_
 
-This button opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_optionsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#optionsarray) object.  Whether the full message or simply a comment that the player has entered a message appears is controlled by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets-Descriptions#settingsarray) object on the game widget.
+This button opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_optionsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#optionsarray) object.  Whether the full message or simply a comment that the player has entered a message appears is controlled by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object on the game widget.
 
 ### recallButton
 _Recall & Shuffle_
