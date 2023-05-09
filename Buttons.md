@@ -66,9 +66,11 @@ This button opens an input box with a drop-down menu. The player can select an i
 ### playerAidButton
 _Show/Hide Player Aid_
 
-When made visible by the `playerAidButton` property of the [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) object, this button makes player aids visible within the room.
+When made visible by the `playerAidButton` property of the [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) object, this makes a button visible in the upper-right corner of the room. Clicking the button toggles between showing the available player aids for that game and hiding them. The button only shows/hides the aids for the player clicking the button. The player aid must have a name such `playerAid9` where the number matches the `gameID` number; this is how the button identifies which player aid to display. If multiple player aids are needed for the same game, they should be similarly named but add an "a", "b", etc. at the end, although the exact name for these additional widgets does not matter. What does matter is that the additional aids must be children of the main one. There are two types of player aids available.
 
-details TBD.
+The first type is an image. For example, in Doppelkopf, three images with symbols and charts are displayed when the player clicks on the `Show/Hide Player Aid` button. These are just basic widgets with an `image` property displaying helpful information. Because this is a public library game, if you add this type of player aid, the metadata for the room must be updated with attribution information for the aid.
+
+The second type is a scoreboard, but one that functions as an easy way to display static data in a table and not as an interactive scoring mechanism. For example, in 3-player Coiffeur Jass, the player aid is a scoreboard with 2 columns. The left column is the name of the contract and the right column is information about what the requirements for that contract are. The player aid itself is a scoreboard and it can be styled using any of the techniques available for scoreboard widgets. For more information about that, see the Scoreboard tutorials on VTT and the [scoreboard wiki](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Widgets#scoreboard).
 
 ### recallButton
 _Recall & Shuffle_
