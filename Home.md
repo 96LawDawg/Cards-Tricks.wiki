@@ -17,7 +17,7 @@ Adding a new game pre-set consists of the following basic steps:
   }
 ```
 
-6. If necessary, make new buttons or other widgets. If making multiple widgets that can all be used in the same game/group of games, it is best to have one widget be the parent if possible as that simplifies the code. You need to make the widget appear (for your game) and disappear (for all other games) by changing the `scale` to 1 (or some other positive non-0 value) or 0. You set the scale in your game using the [_displayArray_]() object. For example, in Differenzler Jass, a dice is displayed at scale 1 using:
+6. If necessary, make new buttons or other widgets. If making multiple widgets that can all be used in the same game/group of games, it is best to have one widget be the parent if possible as that simplifies the code. You need to make the widget appear (for your game) and disappear (for all other games) by changing the `scale` to 1 (or some other positive non-0 value) or 0. You set the scale in your game using the [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) object. For example, in Differenzler Jass, a dice is displayed at scale 1 using:
 
 ```
 "displayArray": [
@@ -29,6 +29,8 @@ Adding a new game pre-set consists of the following basic steps:
 ```
 
 However, when you create new widgets using this method, you must also add a corresponding entry setting the scale to 0 in the "Default" game type widget.
+
+The other way you can add widgets to a room is by adding a widget to the "Item" tray. This is a collection of shapes, symbols, numbers, etc. that are used to indicate various situations during game play. Read more about that at [_itemsButton_]().
 
 
 7. If specialized player aids are appropriate, see the information in ....
