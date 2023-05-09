@@ -3,9 +3,13 @@ The purpose of this wiki entry is to assist game developers with adding new game
 Adding a new game pre-set consists of the following basic steps:
 
 1. In the Cards-Tricks room in the Public Library, view the room in the JSON Editor using ctrl-J.
+
 2. Find a game pre-set (a blue and white widget off-screen to the left with an `id` `gameIDx` where "x" is a number from 0 to n. Try to find an existing widget that is as close as possible in rules and mechanics as an existing game.
+
 3. Copy the widget and give it a new `text` property that is the name of the game.
+
 4. Edit the properties and routines on the widget using the guidelines in [Game Pre-Sets](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets).
+
 5. If necessary, make modifications to [Buttons](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons). However, you should not change anything on the buttons themselves as multiple games already rely on the routine. It is best to off-load any special requirements to the new game widget you are creating. There are already multiple off-ramps on existing buttons to call special routines. And if there is a routine that does not have an off-ramp you need, simply add it the following into the JSON of the routine (and change "customNameRoutine" to whatever is appropriate):
 
 ```
@@ -33,7 +37,9 @@ However, when you create new widgets using this method, you must also add a corr
 The other way you can add widgets to a room is by adding a widget to the "Item" tray. This is a collection of shapes, symbols, numbers, etc. that are used to indicate various situations during game play. Read more about that at [_itemsButton_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#itemsbutton).
 
 7. If specialized player aids are appropriate, see the information in [_playerAidButton_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#playeraidbutton).
+
 8. If you need to modify the properties of an existing deck or create a new deck, see the information in [Cards and Decks](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks).
+
 9. Make any necessary changes to the metadata of the room to reflect your new game.
 
 When you have made the changes, either start a pull request in GitHub (if you know how to do that), or post in the VTT Discord in the public-library channel with a link to a room with your changes and a summary of what you did. If you made a change that should be noted in this wiki (for example, the creating of a routine type on a game widget), please let us know.
