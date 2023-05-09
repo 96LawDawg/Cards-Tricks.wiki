@@ -32,8 +32,8 @@ However, when you create new widgets using this method, you must also add a corr
 
 The other way you can add widgets to a room is by adding a widget to the "Item" tray. This is a collection of shapes, symbols, numbers, etc. that are used to indicate various situations during game play. Read more about that at [_itemsButton_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#itemsbutton).
 
-7. If specialized player aids are appropriate, see the information in [_playerAidsButton_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#playeraidsbutton) ....
-8. If you need to modify the properties of an existing deck or create a new deck, see the information in ...
+7. If specialized player aids are appropriate, see the information in [_playerAidButton_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#playeraidbutton).
+8. If you need to modify the properties of an existing deck or create a new deck, see the information in [Cards and Decks](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks).
 9. Make any necessary changes to the metadata of the room to reflect your new game.
 
 When you have made the changes, either start a pull request in GitHub (if you know how to do that), or post in the VTT Discord in the public-library channel with a link to a room with your changes and a summary of what you did. If you made a change that should be noted in this wiki (for example, the creating of a routine type on a game widget), please let us know.
