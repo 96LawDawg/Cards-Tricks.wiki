@@ -1,4 +1,4 @@
-The purpose of this wiki entry to assist game developers with adding an additional game pre-set into the Cards-Tricks room. This discussion assumes you have a basic familiarity with how to edit games using the advanced editor features of virtualtabletop.io. If not, you should familiarize yourself with the editor features and the basics of widget properties and routines using the [VTT wiki and tutorials](https://github.com/ArnoldSmith86/virtualtabletop/wiki).
+The purpose of this wiki entry is to assist game developers with adding new game pre-sets into the Cards-Tricks room on [virtualtabletop.io](https://virtualtabletop.io), also known as VTT. This discussion assumes you have a basic familiarity with how to edit games using the advanced editor features of virtualtabletop.io. If not, you should familiarize yourself with the editor features and the basics of widget properties and routines using the [VTT wiki and tutorials](https://github.com/ArnoldSmith86/virtualtabletop/wiki).
 
 Adding a new game pre-set consists of the following basic steps:
 
@@ -6,10 +6,33 @@ Adding a new game pre-set consists of the following basic steps:
 2. Find a game pre-set (a blue and white widget off-screen to the left with an `id` `gameIDx` where "x" is a number from 0 to n. Try to find an existing widget that is as close as possible in rules and mechanics as an existing game.
 3. Copy the widget and give it a new `text` property that is the name of the game.
 4. Edit the properties and routines on the widget using the guidelines in [Game Pre-Sets](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets).
-5. If necessary, make modifications to [Buttons](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons). However, be careful changing anything on the buttons themselves as multiple games already rely on the routine. It is best to off-load any special requirements to the new game widget you are creating. There are already multiple off-ramps on the buttons to call special routines.
-If necessary, make new buttons or other widgets...
-6. If specialized player aids are appropriate, see the information in ....
-7. If you need to modify the properties of an existing deck or create a new deck, see the information in ...
-8. Make any necessary changes to the metadata of the room to reflect your new game.
+5. If necessary, make modifications to [Buttons](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons). However, you should not change anything on the buttons themselves as multiple games already rely on the routine. It is best to off-load any special requirements to the new game widget you are creating. There are already multiple off-ramps on existing buttons to call special routines. And if there is a routine that does not have an off-ramp you need, simply add it the following into the JSON of the routine (and change "customNameRoutine" to whatever is appropriate):
+
+```
+  "var gameID = 'gameID' + ${PROPERTY preSet OF preSetsButton}",
+  {
+    "func": "CALL",
+    "widget": "${gameID}",
+    "routine": "customNameRoutine"
+  }
+```
+
+6. If necessary, make new buttons or other widgets. If making multiple widgets that can all be used in the same game/group of games, it is best to have one widget be the parent if possible as that simplifies the code. You need to make the widget appear (for your game) and disappear (for all other games) by changing the `scale` to 1 (or some other positive non-0 value) or 0. You set the scale in your game using the [_displayArray_]() object. For example, in Differenzler Jass, a dice is displayed at scale 1 using:
+
+```
+"displayArray": [
+  [
+    "suitDice",
+    1
+  ]
+]
+```
+
+However, when you create new widgets using this method, you must also add a corresponding entry setting the scale to 0 in the "Default" game type widget.
+
+
+7. If specialized player aids are appropriate, see the information in ....
+8. If you need to modify the properties of an existing deck or create a new deck, see the information in ...
+9. Make any necessary changes to the metadata of the room to reflect your new game.
 
 When you have made the changes, either start a pull request in GitHub (if you know how to do that), or post in the VTT Discord in the public-library channel with a link to a room with your changes and a summary of what you did.
