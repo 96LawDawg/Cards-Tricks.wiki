@@ -77,7 +77,16 @@ This button recalls and shuffles all cards that are part of the game being playe
 ### scoreButton
 _Add Card Points_
 
-This button opens
+This button calculates points and cards and enters them into the Card Points line of the temporary (small) scoreboard. Debugging this routine can be quite complicated because of the way it is structured. The button works using the following ideas:
+
+1. The [_scoreSystem_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#scoresystem) object on the game widget and the `order` property on each `cardType` are the foundational elements to calculating the score. Although most `scoreSystems` use 14 values (0 to start and 13 values for the 13 cards in each of the standard suits), the routine first looks at what the longest array in the `scoreSystem` object is and uses that to set up multiple `loopRoutines`.
+2. The button prompts the user to make sure cards are in the right place and, if appropriate, the trump indicator widget is properly set using the [_trumpIndicator_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpindicator) property.
+3. Using the values in `scoreSystem`, a `loopRoutine for each of the 8 seats gathers all cards currently in the holder, the backHolder, or the capturedHolder related to that seat. The cards are sorted into one of 4 possible collections representing `allCards`, `trumpCards`, `noTrumpCards`, and `otherCards`.
+4. For each of the 4 possible collections, a `loopRoutine` iterates over every value in the `scoreSystem` for that type of collection/card.
+5. Then, for each card in the collection, it is compared to the `scoreSystem` value. If it matches, the `points` variable is increased by the `order` value specified on the `cardType`. In this way, the `points` variable is incremented by the value of one card at a time for every seat.
+6. Once the seat's points value has been determined, the routine optionally calls the [_scoreExceptionsRoutine-](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#scoreexceptionsroutine) on the game widget for further processing.
+7. The score is entered on the Card Points line of the temporary (small) scoreboard for each seat.
+8. Finally, the routine determines whether any players are on ad hoc variable teams. The routine examines the `teamGroup` widget for each seat. The team widgets are hidden by default but can be displayed by setting the `variableScore` property of [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) to true. For any seats that have matching letters on the variable team indicator widget, the scores are aggregated and then entered on the Card Points line of the temporary (small) scoreboard. If the game has fixed partnerships (North-South and East-West), then the scoreboard widgets handle the team score aggregation automatically.
 
 ### sortButton
 _Sort_
