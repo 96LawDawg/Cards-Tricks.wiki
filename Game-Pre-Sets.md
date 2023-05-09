@@ -97,10 +97,10 @@ As you can see from the information provided it, it is possible to create widget
 **Optional**. This object and its arrays play a vital role in automatically counting captured points in point-trick games. There is no default "scoreSystem." It must be added for each game that needs it. The object consists of 4 arrays of 14 values each. The first (0 index) value in each array is always 0 and is unused in the calculations but must not be left blank. The remaining values are the points for cards in order of A,2,3,4,5,6,7,8,9,10,J,Q,K. The point values must be correctly reflected in the "order" value in the "cardType." The first array is for situations when all cards are the same no matter if there are trumps or not. The second array is for the point value of trump cards. The third array is for the point value of non-trump cards. The fourth array is for when trumps exist, but the contract is a "no trump" contract (as in some Jass games). The same basic set-up is used for non-standard decks. For example, look at the "Crow" or "Königrufen" game widgets. The game scoring system for a tarot deck when cards are counted in groups of 3 is an object of 1 array of 6 values. The first value is always 0 as an index. Then cards are listed in point order of 0.333, 1.333, 2.333, 3.333, 4.333. The cards in the deck that are worth each value are reflected in the "order" value in the "cardType."
 
 ### sort1
-**Optional**. Used as the primary sort key when the `Sort` button is pressed. This value should correspond to the appropriate property on the deck being used.
+**Optional**. Used as the primary sort key when the [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton) button is pressed. This value should correspond to the appropriate property on the deck being used.
 
 ### sort2
-**Optional**. Used as the secondary sort key when the `Sort` button is pressed. This value should correspond to the appropriate property on the deck being used.
+**Optional**. Used as the secondary sort key when the [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton) button is pressed. This value should correspond to the appropriate property on the deck being used.
 
 ### trumpFaces
 **Optional**. Used as the available faces on the "trump" widget in the lower-left of the screen. By default, the faces are "", clubs, diamonds, hearts, spades, and "No Trump". The faces of the widget can be changed as needed for each game type. Changing this will not change the options available to players using the bid buttons but may interfere with certain automatic scorekeeping routines.
@@ -112,7 +112,7 @@ As you can see from the information provided it, it is possible to create widget
 **Optional**. Used to automatically set the trump indicator widget to a certain suit when a game always has a set trump suit. Possible values are 1 for clubs, 2 for diamonds, 3 for hearts, and 4 for spades. Note that these values correspond to the "activeFace" of the trump widget and "suit" property in the "cardType". 
 
 ### trumpIndicator
-**Optional**. When true, this is used to display a pop-up warning to players when the "Add Card Points" button has been pressed but the trump indicator widget is "".
+**Optional**. When true, this is used to display a pop-up warning to players when the [_Add Card Points_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton) button has been pressed but the trump indicator widget is "".
 
 # Custom Routines
 
