@@ -1,5 +1,1 @@
-Need home page updated with overview
-
-Need section on Misc widgets with: deckOptions and tempSeat1
-
-Need to explain cards and decks
+The purpose of this wiki entry to to assist game developers with adding an additional game pre-set into the Cards-Tricks room. This discussion assumes you have a basic familiarity with how to edit games using the advanced editor features of virtualtabletop.io. If not, you should familiarize yourself with the editor features and the basics of widget properties and routines using the [_VTT wiki and tutorials_](https://github.com/ArnoldSmith86/virtualtabletop/wiki).
