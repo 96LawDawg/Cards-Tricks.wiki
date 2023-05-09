@@ -94,6 +94,15 @@ This button takes does the following:
 3. Sets the turn to the player that pressed the button.
 4. Allows for a call to [_takeRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#takeroutine) to take any special actions based on the game widget.
 
+### transferScoreButton
+_Transfer Score_
+
+When displayed using the `transferScoreButton` property of [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray), this button takes does the following:
+
+1. Optionally calls [_transferExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#transferexceptionsroutine). If [_transferButtonReturn_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#transferbuttonreturn) is false, then the exceptions routine will run first and then the regular button routine described in number 2 will run. If true, then only the exception routine on the game widget will run and the regular button routine described in number 2 will not run.
+2. Calculates the difference between the displayed total on the temporary (small) scoreboard and the Card Points line. Enters that calculated value for each player onto the main scoreboard into `currentRound`.
+
+
 ### turnButton
 _Turn_
 
