@@ -82,6 +82,7 @@ This button takes does the following:
 1. If this is the first time for this pre-set the player has pressed the button, it prompts the player to choose to sort high-to-low from either right-to-left or left-to-right.
 2. Sorts the cards in the hand of the player (owned by the player in `hand`) first using the [_sort1_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sort1) key on the cards and then by the [_sort2_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sort2) key.
 3. Calls the [_sortPreExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sortpreexceptionsroutine) before sorting and the [_sortExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sortexceptionsroutine) after sorting.
+4. Lowers all cards raised as staged for play using the `clickPlay` setting of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray).
 
 ### takeButton
 _Take_
