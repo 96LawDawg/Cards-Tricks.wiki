@@ -74,6 +74,11 @@ This button recalls and shuffles all cards that are part of the game being playe
 4. Sets the `currentRound` property on the main scoreboard to the next value (if appropriate for the game) and also resets the "currentRound" property of the temporary scoreboard to 0.
 5. Erases any cloned cards being displayed as a result of pressing the `Show Hand` button.
 
+### scoreButton
+_Add Card Points_
+
+This button opens
+
 ### sortButton
 _Sort_
 
@@ -107,13 +112,3 @@ When displayed using the `transferScoreButton` property of [_displayArray_](http
 _Turn_
 
 This button takes moves the turn (glowing seat) indicator to the next seat. By default the turn moves clockwise, but this can be changed using the `turnDirection` setting of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray). Optionally, this also calls [_turnRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#turnroutine) on the game widget to implement any special events for that game.
-
-
-
-Still need:
-
-Add Card Points
-
-Transfer Score
-
-
