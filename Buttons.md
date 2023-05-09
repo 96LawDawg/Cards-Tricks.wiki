@@ -66,7 +66,9 @@ This button opens an input box with a drop-down menu. The player can select an i
 ### playerAidButton
 _Show/Hide Player Aid_
 
-tbd 
+When made visible by the `playerAidButton` property of the [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) object, this button makes player aids visible within the room.
+
+details TBD.
 
 ### recallButton
 _Recall & Shuffle_
