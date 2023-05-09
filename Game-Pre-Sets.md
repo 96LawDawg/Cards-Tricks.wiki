@@ -6,7 +6,7 @@ Various widgets (blue and white, maintained off-screen) are used to configure pr
 **Mandatory**. This just gives the widgets their color and text size so they are visible in the editor.
 
 ### text
-**Mandatory**. This is the text that is displayed on the widget itself, but more importantly, this is how the name of the game will appear to the players in the drop-down menu when the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Button-Descriptions#presetsbutton) button is pressed.
+**Mandatory**. This is the text that is displayed on the widget itself, but more importantly, this is how the name of the game will appear to the players in the drop-down menu when the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) button is pressed.
 
 # Custom Properties
 
@@ -36,10 +36,10 @@ Various widgets (blue and white, maintained off-screen) are used to configure pr
 As you can see from the information provided it, it is possible to create widgets that serve only a single game or a limited subset of games. To implement this, simply add the widget to the room then add the name of the widget and the value 0 to the `displayArray` in the default widget. Finally, add the same (except change the value to 1) for the new game's widget. If more than one widget is needed, generally you only need to list one of them in the array and make the other widgets children of the listed one. That may not work in all circumstances.  Finally, if the added widget is a holder, remember that even though the scale of the widget is 0 when it is not displayed, objects matching the `dropTarget` of the holder can still be dropped into the invisible widget. So you will need to manage that through some other mechanism.
 
 ### gameID
-**Mandatory**. Must be set to true. This is used by the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Button-Descriptions#presetsbutton) button to select widgets to be listed in the drop-down menu.
+**Mandatory**. Must be set to true. This is used by the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) button to select widgets to be listed in the drop-down menu.
 
 ### hintText
-**Optional**. This is text that is displayed when the player hovers over the name of the game to the right of the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Button-Descriptions#presetsbutton) button. Must be in the format `"\"Text\\a\\a More text.\""` Use `\\a` to create a new line and `\\a\\a` to create a new line with a blank space.
+**Optional**. This is text that is displayed when the player hovers over the name of the game to the right of the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) button. Must be in the format `"\"Text\\a\\a More text.\""` Use `\\a` to create a new line and `\\a\\a` to create a new line with a blank space.
 
 ### optionsArray
 **Optional**. These are the options the player will see in the drop-down menu when clicking the `Message` button. This is typically used for players to indicate contracts, announcements, and other point-related activities that will be displayed in the activity log. The `Message` button will appear on screen automatically if this property is not null and the button will not be displayed if the property is null. Each entry in the object should contain a "value" entry that is displayed on the activity log and a "text" entry that is displayed on the screen when the player presses the button.
@@ -122,13 +122,13 @@ These routines activate when `CALL`ed by another routine in the room. When debug
 **Optional**. _Called by: `Deal`_. No games currently use this. It is available as a possible expansion option.
 
 ### preSetExceptionsRoutine
-**Optional**. _Called by: [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Button-Descriptions#presetsbutton) (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the "preSetExceptionsRoutine" located there.
+**Optional**. _Called by: [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the "preSetExceptionsRoutine" located there.
 
 ### recallRoutine
 **Optional**. _Called by: `Recall & Shuffle`_. No games currently use this. It is available as a possible expansion option.
 
 ### resetRoutine
-**Optional**. _Called by: [_Reset Scores_](https://github.com/96LawDawg/Cards-Tricks/wiki/Button-Descriptions#resetscoresbutton)_. This routine is called as part of the overall resetting of the scores. For example, this is used in Coiffeur Jass to reset the specialized scoreboard used in that game.
+**Optional**. _Called by: [_Reset Scores_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#resetscoresbutton)_. This routine is called as part of the overall resetting of the scores. For example, this is used in Coiffeur Jass to reset the specialized scoreboard used in that game.
 
 ### scoreExceptionsRoutine
 **Optional**. _Called by: `Add Card Points`_. This routine is called after the points are calculated using the normal button routine. For details about what information is available in this `CALL`ed routine, see `Add Card Points` button. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with either the variable `${result}` or `${points}`. They are equivalent. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Hearts, this routine is used to add the 13 points for value of the queen of spades to the player that captured that card.
