@@ -74,6 +74,15 @@ This button recalls and shuffles all cards that are part of the game being playe
 4. Sets the `currentRound` property on the main scoreboard to the next value (if appropriate for the game) and also resets the "currentRound" property of the temporary scoreboard to 0.
 5. Erases any cloned cards being displayed as a result of pressing the `Show Hand` button.
 
+### sortButton
+_Sort_
+
+This button takes does the following:
+
+1. If this is the first time for this pre-set the player has pressed the button, it prompts the player to choose to sort high-to-low from either right-to-left or left-to-right.
+2. Sorts the cards in the hand of the player (owned by the player in `hand`) first using the [_sort1_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sort1) key on the cards and then by the [_sort2_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sort2) key.
+3. Calls the [_sortPreExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sortpreexceptionsroutine) before sorting and the [_sortExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sortexceptionsroutine) after sorting.
+
 ### takeButton
 _Take_
 
