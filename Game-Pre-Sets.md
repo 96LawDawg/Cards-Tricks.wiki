@@ -94,7 +94,61 @@ As you can see from the information provided it, it is possible to create widget
 * variableScore - _Default: false_. When true, shows small black, red, and white squares near each seat. Possible values on the widget are A, B, C, D. Players can click the widget to cycle through the options. This is used during games with variable partnerships to indicate who the partners are. This could be 1 vs 3, or 2 vs 2, or any other combination available with 4 letters. It does not matter which letters are which so long as each group of partners match. When the [_Add Card Points_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton) button is pressed, scores are calculated based on the letter groupings. When false, the letter widgets are not displayed.
 
 ### scoreSystem
-**Optional**. This object and its arrays play a vital role in automatically counting captured points in point-trick games. There is no default "scoreSystem." It must be added for each game that needs it. The object consists of 4 arrays of 14 values each. The first (0 index) value in each array is always 0 and is unused in the calculations but must not be left blank. The remaining values are the points for cards in order of A,2,3,4,5,6,7,8,9,10,J,Q,K. The point values must be correctly reflected in the "order" value in the "cardType." The first array is for situations when all cards are the same no matter if there are trumps or not. The second array is for the point value of trump cards. The third array is for the point value of non-trump cards. The fourth array is for when trumps exist, but the contract is a "no trump" contract (as in some Jass games). The same basic set-up is used for non-standard decks. For example, look at the "Crow" or "Königrufen" game widgets. The game scoring system for a tarot deck when cards are counted in groups of 3 is an object of 1 array of 6 values. The first value is always 0 as an index. Then cards are listed in point order of 0.333, 1.333, 2.333, 3.333, 4.333. The cards in the deck that are worth each value are reflected in the "order" value in the "cardType."
+**Optional**. This object and its arrays play a vital role in automatically counting captured points in point-trick games. There is no default "scoreSystem." It must be added for each game that needs it. The object consists of 4 arrays of 14 values each. The first (0 index) value in each array is always 0 and is unused in the calculations but must not be left blank. The remaining values are the points for cards in order of A,2,3,4,5,6,7,8,9,10,J,Q,K. The point values must be correctly reflected in the "order" value in the "cardType." The first array is for situations when all cards are the same no matter if there are trumps or not. The second array is for the point value of trump cards. The third array is for the point value of non-trump cards. The fourth array is for when trumps exist, but the contract is a "no trump" contract (as in some Jass games). The same basic set-up is used for non-standard decks. For example, look at the "Crow" or "Königrufen" game widgets. The game scoring system for a tarot deck when cards are counted in groups of 3 is an object of 1 array of 6 values. The first value is always 0 as an index. Then cards are listed in point order of 0.333, 1.333, 2.333, 3.333, 4.333. The cards in the deck that are worth each value are reflected in the "order" value in the "cardType." Here is an example with an explantion (from the Jass games):
+
+```
+ "scoreSystem": [
+    [],     The "allCards" array is not used but it must be included as a blank array
+    [       This is the array for "trumpCards"
+      0,    The first entry is not used, but must be included. Could be 0 or "null"
+      11,   Ace = 11
+      0,    Two through Five are not present in Jass, but must be included as 0 or "null"
+      0,
+      0,
+      0,
+      0,    Six = 0
+      0,    Seven = 0
+      0,    Eight = 0
+      14,   Nine = 14
+      10,   Ten = 10
+      20,   Jack = 20
+      3,    Queen = 3
+      4     King = 4
+    ],
+    [       This is the array for "otherCards"
+      0,    The first entry is not used, but must be included. Could be 0 or "null"
+      11,   Ace = 11
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      10,  Ten = 10
+      2,   Jack = 2
+      3,   Queen = 3
+      4    King = 4
+    ],
+    [      This is the array for "noTrumpCards" when there are no trumps
+      0,   The first entry is not used, but must be included. Could be 0 or "null"
+      11,  Ace = 11
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      8,   Eight = 8
+      0,   Nine = 9
+      10,  Ten = 10
+      2,   Jack = 2
+      3,   Queen = 3
+      4    King = 4
+    ]
+  ]
+```
 
 ### sort1
 **Optional**. Used as the primary sort key when the [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton) button is pressed. This value should correspond to the appropriate property on the deck being used.
