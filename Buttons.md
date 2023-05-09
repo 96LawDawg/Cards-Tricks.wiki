@@ -94,6 +94,11 @@ This button takes does the following:
 3. Sets the turn to the player that pressed the button.
 4. Allows for a call to [_takeRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#takeroutine) to take any special actions based on the game widget.
 
+### turnButton
+_Turn_
+
+This button takes moves the turn (glowing seat) indicator to the next seat. By default the turn moves clockwise, but this can be changed using the `turnDirection` setting of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray). Optionally, this also calls [_turnRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#turnroutine) on the game widget to implement any special events for that game.
+
 
 
 Still need:
@@ -102,8 +107,4 @@ Add Card Points
 
 Transfer Score
 
-Turn
 
-Sort
-
-Take
