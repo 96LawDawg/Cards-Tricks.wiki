@@ -64,6 +64,8 @@ _Message_
 
 This button opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_messageArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#messagearray) object. Either the full message, or simply a comment that the player has entered a message, appears is the activity log as set by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object on the game widget.
 
+Some elements of the Cards-Tricks room are not easily changed. For example, a basic premise of the room is that the standard 4 suits of the French-suited deck will be used when bidding. So the bid menu buttons use those symbols. If your game requires bidding with different suits, then this button and the `messageArray` settings are how incorporate that. You can, however, have the trump indicator reflect the suits you are using by changing the [_trumpFaces_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpfaces) on the game type widget.
+
 ### playerAidButton
 _Show/Hide Player Aid_
 
@@ -83,7 +85,7 @@ This button recalls and shuffles all cards that are part of the game being playe
 1. Sets the trick count display (below `Recall & Shuffle` button) to 0.
 2. Resets all bid information, the trump indicator, the declarer indicator, the variable team widgets, and the turn indicator.
 3. Erases the activity log.
-4. Sets the `currentRound` property on the main scoreboard to the next value (if appropriate for the game) and also resets the "currentRound" property of the temporary scoreboard to 0.
+4. Sets the `currentRound` property on the main scoreboard to the next value (if appropriate for the game) and also resets the `currentRound` property of the temporary scoreboard to 0.
 5. Erases any cloned cards being displayed as a result of pressing the `Show Hand` button.
 
 ### scoreButton
