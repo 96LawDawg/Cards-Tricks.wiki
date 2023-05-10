@@ -118,8 +118,8 @@ _Take_
 This button does the following:
 
 1. Moves all cards from the play area (either the common center holder or the holders by each seat, depending on the `centerShow` property of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray)) to the `backHolder` for each seat. If the visible mini-holder for captured cards is enabled by `capturedHolder` of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray), then it moves the designated cards to the captured holder. Depending on the setting, some cards may be displayed in the captured holder and some may be face down in the back holder.
-2. Increases the trick count value by one in the `tricksCount` widget below the [_Recall & Shuffle_](#recallButton) button and in the tricks scoreboard (if enabled by `showTricks` in [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray).
-3. Sets the turn to the player that pressed the button.
+2. Increases the trick count value by one in the `tricksCount` widget below the [_Recall & Shuffle_](#recallButton) button and in the tricks scoreboard (if enabled by `showTricks` in [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray)).
+3. Sets the turn to the player that pressed the button to lead the next trick.
 4. Allows for a call to [_takeRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#takeroutine) to take any special actions based on the game widget.
 
 ### transferScoreButton
