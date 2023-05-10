@@ -47,7 +47,7 @@ This deck has some elements that should be inherited by other decks:
 ### deck2
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 1
 
-This deck is essentially a mirror image of [_deck1_](#deck1). It uses `inheritFrom` to copy all of the information from `deck1`. This deck is activated when in conjunction with `deck1` when a game is needs two decks.
+This deck is essentially a mirror image of [_deck1_](#deck1). It uses `inheritFrom` to copy all of the information from `deck1`. This deck is activated in conjunction with `deck1` when a game uses two decks.
 
 ### tarokyDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 2
