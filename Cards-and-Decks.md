@@ -12,13 +12,47 @@ This holder is located off-screen to the right. It is the parent for all deck wi
 
 # Decks
 
-The parent of all decks should set to [_offHolder_](#offholder). Currently available decks include:
+The parent of all decks should set to [_offHolder_](#offholder). If you add a new deck, be sure to include the following property on your deck.
+
+```
+"inheritFrom": {
+  "deck1": [
+    "cardDefaults"   
+  ]
+}
+```
+
+Currently available decks include:
 
 ### crowDeck
 (Index: 3)
 
+This deck is similar in function (but not appearance) to a deck of Rook cards. The colors and shapes were chosen for this deck based on making them accessible to [color-blind players](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Public-Library-Guidelines#key-principles). It consists of 4 colored/shaped suits of cards with values of 1 - 14. It also includes one "Crow" card. The deck is made entirely using CSS and shapes included in the VTT assets. It uses `inheritFrom` to copy a couple of properties from [_deck1_](#deck1)
+
+### deck1
+(Index: 0)
+
+This deck is the main deck used by the room. It is a standard French-suited 52 card deck consisting of 13 cards in each of the clubs, spades, hearts, and diamonds suits. The corner indices on the cards and all the card markings and colors are made using CSS and shapes included in the VTT assets. The face cards are images in the VTT assets. The cards are built this way, rather than as a single image per card, to reduce file size and provide maximum flexibility for color and positioning of the symbols.
+
+This deck has some elements that should be inherited by other decks:
+
+`cardDefaults`:
+ - The `classes` parameter is used to make the cards glide smoothly around the room, even during most movement initiated by routines.
+ - The `css` parameter is used to make sure the appearance of the cards look the same no matter what holder they are in and to add a blue border hover effect when the cards are being moused-over in the `hand`.
+ - The `stagedChangeRoutine` is part of the code used by the `clickPlay` property of the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object.
+ - The `clickRoutine` is also part of the click-to-play system.
+
+### deck2
+(Index: 1)
+
+This deck is essentially a mirror image of [_deck1_](#deck1). It uses `inheritFrom` to copy all of the information from `deck1`. This deck is activated when in conjunction with `deck1` when a game is needs two decks.
+
+### tarokyDeck
+(Index: 2)
+
+This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are clubs, spades, hearts, and diamonds. Each suit consists of 4 face cards. The black suits also have cards 7-10 and the red suits also have cards 1-4. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. These particular tarot card images were chosen due to their availability under copyright.
+
 # Cards
 
-decks and cards
 
 
