@@ -150,7 +150,7 @@ Here is an example with an explanation from the Jass games:
       0,
       0,
       8,   Eight = 8
-      0,   Nine = 9
+      0,   Nine = 0
       10,  Ten = 10
       2,   Jack = 2
       3,   Queen = 3
