@@ -1,5 +1,7 @@
 Various widgets (blue and white, maintained off-screen to the left) are used to configure pre-set details for specific games. In theory, an unlimited number of pr-sets may be placed into the room. This entry describes each property (as listed in the order displayed using the VTT JSON Editor) that can be adjusted on a game type widget. The [_Default Properties_](#Default-Properties) are required on all games. [_Custom Properties_](#Custom-Properties) (except for [_gameID_](#gameID)) and [_Custom Routines_](#Custom-Routines) are optional and only need to be added to modify default behavior. Some of these modifications only appear on a few game widgets and some appear with different variations on many games. And a few of the custom routines are not currently used but exist for possible future expansion.
 
+The properties are easy to configure and do not require much knowledge of VTT automation. Setting the properties will allow you to create the basic framework for a game that is loaded the same way every time a player selects that option from the pre-sets menu. If you want to add or modify existing automation, you will need to use one or more of the custom routines and the [VTT functions used in routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions).
+
 # Default Properties
 
 ### css
