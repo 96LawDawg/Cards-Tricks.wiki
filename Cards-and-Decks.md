@@ -29,6 +29,8 @@ Currently available decks include:
 
 This deck is similar in function (but not appearance) to a deck of Rook cards. The colors and shapes were chosen for this deck based on making them accessible to [color-blind players](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Public-Library-Guidelines#key-principles). It consists of 4 colored/shaped suits of cards with values of 1 - 14. It also includes one "Crow" card. The deck is made entirely using CSS and shapes included in the VTT assets. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
 
+This deck also has the potential to be used in a variety of different applications. If you just need a four-suited deck with numbers, then this could be easily modified for different games. For example, you could simply hide the Crow card and cards numbered 11-14 if you just needed cards 1-10 in your deck. You can do that using the [_hideCardsByType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#hidecardsbytype) property of the game type widget.
+
 ### deck1
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 0
 
