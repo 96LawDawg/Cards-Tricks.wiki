@@ -12,22 +12,13 @@ This holder is located off-screen to the right. It is the parent for all deck wi
 
 # Decks
 
+The parent of all decks should set to [_offHolder_](#offholder). Currently available decks include:
 
-
-The parent of all decks should set to [_offHolder_](#offholder)
+### crowDeck
+(Index: 3)
 
 # Cards
 
 decks and cards
 
-
-
-
-A couple of widgets maintained off-screen are key to properly implementing the cards and decks used in the Cards-Tricks room. There are also a couple of other off-screen widgets in the same area unrelated to cards and they are described in [Other Widgets](https://github.com/96LawDawg/Cards-Tricks/wiki/Other-Widgets).
-
-# Miscellaneous Widgets
-
-### deckOptions
-
-This basic widget is located off-screen to the right. If you add a new deck to the room, you need to update the `decksArray` object on this widget with the name of the deck. This works in conjunction with the `deckType` property of the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object. Whether a player uses the [_Decks & Players_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#settingsdecks) button to choose a deck or uses the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) button to select a pre-set, this object is what is referenced to set the active deck. 
 
