@@ -62,7 +62,7 @@ This button alternately opens and closes a small "tray" with several icons. Only
 ### messageButton
 _Message_
 
-This button opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_optionsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#optionsarray) object.  Whether the full message or simply a comment that the player has entered a message appears is controlled by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object on the game widget.
+This button opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_messageArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#messagearray) object. Either the full message, or simply a comment that the player has entered a message, appears is the activity log as set by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object on the game widget.
 
 ### playerAidButton
 _Show/Hide Player Aid_
