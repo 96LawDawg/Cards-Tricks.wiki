@@ -40,8 +40,10 @@ The other way you can add widgets to a room is by adding a widget to the "Item" 
 
 7. If specialized player aids are appropriate, see the information in [_playerAidButton_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#playeraidbutton).
 
-8. If you need to modify the properties of existing cards or deck, or to create a new deck, see the information in [Cards and Decks](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks).
+8. You can also add some instructions for how to use the room when players hover over the name of the game in the upper left using the [_hintText_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#hinttext) property.
 
-9. Make any necessary changes to the metadata of the room to reflect your new game.
+9. If you need to modify the properties of existing cards or deck, or to create a new deck, see the information in [Cards and Decks](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks).
 
-When you have made the changes, either start a [pull request in GitHub](https://github.com/ArnoldSmith86/virtualtabletop/pulls) (if you know how to do that), or post in the VTT Discord in the [public-library channel](https://discord.com/channels/770758631146782780/789103957938012171) with a link to a room with your changes and a summary of what you did. If you made a change that should be noted in this wiki (for example, the creating of a routine type on a game widget), please let us know.
+10. Make any necessary changes to the metadata of the room to reflect your new game.
+
+11. When you have made the changes, either start a [pull request in GitHub](https://github.com/ArnoldSmith86/virtualtabletop/pulls) (if you know how to do that), or post in the VTT Discord in the [public-library channel](https://discord.com/channels/770758631146782780/789103957938012171) with a link to a room with your changes and a summary of what you did. If you made a change that should be noted in this wiki (for example, the creating of a routine type on a game widget), please let us know.
