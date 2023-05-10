@@ -9,7 +9,7 @@ The Game button allows players to choose from a group of games with options alre
 
 1. It dynamically builds a drop-down list for the player to choose from based on the `id` of the widgets with the property `"gameID": true`. In other words, it looks at all the off-screen blue and white widgets and lets the player choose one to load.
 2. Once selected, the `preSetRoutine` is called to configure many of the settings for the game.
-   * First, the routine loops through all of the default settings in the `Default` game widget to set a new empty baseline. This includes the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray), [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray), and [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) objects.
+   * First, the routine loops through all of the default settings in the "Default" game widget to set a new empty baseline. This includes the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray), [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray), and [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) objects.
    * Then, the routine loops those same arrays on the selected game widget to set up the new properties.
    * The called routine then calls another routine used to refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#presetexceptionsroutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. 
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
@@ -20,7 +20,7 @@ _Reset Scores_
 This button is intended to be used after a game is over if players want to start another round of the same game. It is also used during testing of new games. This button does the following:
 
 1. Erases all existing score values on all seats and scoreboards.
-2. Sets the trick count display (below `Recall & Shuffle` button) to 0.
+2. Sets the trick count display (below [Recall & Shuffle](#recallbutton) button) to 0.
 3. Resets all bid information, the trump indicator, the declarer indicator, the variable team widgets, and the turn indicator.
 4. Removes all items taken from the Items tray and placed in the room.
 5. If the game has a default pre-set trump, that is set.
