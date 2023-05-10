@@ -50,7 +50,7 @@ _Deal_
 This button `MOVE`s cards from `deckHolder` to each seat. If the player has already pressed the `Sort` button once and selected a preference, then the cards will also be sorted for that player. Various aspects of the button are highly customizable on the game widgets. Options include:
 
 1. Setting trumps to a pre-defined suit using the [_trumps_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps) property.
-2. Dealing to a dummy hand using the "dummyHand" value in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
+2. Dealing to a dummy hand using the `dummyHand` value in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
 3. Adding other customized behavior with a [_dealRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#dealroutine).
 
 ### itemsButton
