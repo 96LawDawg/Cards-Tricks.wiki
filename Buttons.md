@@ -91,7 +91,7 @@ This button recalls and shuffles all cards that are part of the game being playe
 ### scoreButton
 _Add Card Points_
 
-This button calculates points and cards and enters them into the Card Points line of the temporary (small) scoreboard. Debugging this routine can be quite complicated because of the way it is structured. The button works using the following ideas:
+This button calculates points on captured cards and enters them into the Card Points line of the temporary (small) scoreboard. Debugging this routine can be quite complicated because of the way it is structured. The button works using the following ideas:
 
 1. The [_scoreSystem_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#scoresystem) object on the game widget and the `order` property on each `cardType` are the foundational elements to calculating the score. Although most score systems use 14 values (0 to start and 13 values for the 13 cards in each of the standard suits), the routine first looks at what the longest array in the `scoreSystem` object is and uses that to set up multiple `loopRoutine`s.
 2. The button prompts the user to make sure cards are in the right place and, if appropriate, the trump indicator widget is properly set using the [_trumpIndicator_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpindicator) property.
