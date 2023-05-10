@@ -2,7 +2,7 @@ There are a few other important widgets maintained off-screen that you should be
 
 ### routines
 
-This basic widget is located off-screen to the right. This sort of widget is very common in VTT rooms as a centralized location to place routines that are `CALL`ed from multiple places. If you need a place to put a routine like that, this is it. Otherwise, routines should be located on the buttons that use them on the specialized game type widget.
+This basic widget is located off-screen to the right. This sort of widget is very common in VTT rooms as a centralized location to place routines that are `CALL`ed from multiple places. If you need a place to put a routine like that, this is it. Otherwise, routines should be located on the buttons that use them or in a routine on the specialized game type widgets.
 
 ### tempSeat1
 
