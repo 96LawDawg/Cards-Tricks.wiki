@@ -42,7 +42,7 @@ _Actions_
 
 This button alternately opens and closes a small menu with several additional buttons. Only the player clicking the button can see the menu. This area is intended to provide a space-friendly way to allow the addition of game-specific buttons. There are 3 buttons available: `Show Hand`, `Show Bid`, and `Show Arrow`. The use of these buttons is described in the metadata for the game. To add your own button, simply create it, make its parent `actionsBox`, and add an explanation of what the button does in the metadata.
 
-One comment about the `Show Hand` button. When that it pressed, it activates a small mini-holder that is displayed over the seat of the player pressing the button. The cards in that mini-holder are sorted (although perhaps not exactly in the same way as the player's actual hand). The cards in that mini-holder are clones of the actual cards and they cannot be moved or interacted with in any way. As cards are removed or added to the player's hand, cloned copies are added or removed to the mini-holder. The clones are deleted when the [_Recall & Shuffle_](#recallButton) is pressed.
+One comment about the `Show Hand` button. When that it pressed, it activates a small mini-holder that is displayed over the seat of the player pressing the button. The cards in that mini-holder are sorted (although perhaps not exactly in the same way as the player's actual hand). The cards in that mini-holder are clones of the actual cards and they cannot be moved or interacted with in any way. As cards are removed or added to the player's hand, cloned copies are added or removed to the mini-holder. The clones are deleted when the [_Recall & Shuffle_](#recallButton) button is pressed.
 
 ### dealButton
 _Deal_
