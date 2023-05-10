@@ -51,13 +51,13 @@ This button `MOVE`s cards from `deckHolder` to each seat. For any players that h
 
 1. Selecting the number of cards to be dealt to each player using the `cardCount` property of the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
 2. Setting the trump indicator to a pre-defined suit using the [_trumps_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps) property.
-3. Dealing to a dummy hand using the `dummyHand` value in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
+3. Dealing to a dummy hand using the `dummyHand` property in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
 4. Adding other customized behavior with a [_dealRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#dealroutine).
 
 ### itemsButton
 _Items_
 
-This button alternately opens and closes a small "tray" with several icons. Only the player clicking the button can see the menu. This area is intended to provide a space-friendly way to allow the addition of game-specific icons. There are multiple icons and 2 buttons available. The use of the icons and buttons is described in the metadata for the game. To add your own icon, copy one of the existing holders (recursively) and move it to an available spot on the tray. Ensure the `dropTarget` property on the holder matches the number at the end of the `id` and also matches the `item` property on the widget. Change the widget as needed to make it the appropriate color (which will change when it is dragged out of its holder unless you copy one of the suit icon holders). Also make sure the widget has the `itemMarker` property set to true. This widgets are managed through a cloning system so the original widget remains in place and a clone is dragged out by the player. When the pieces are returned to the tray, they are simply deleted.
+This button alternately opens and closes a small "tray" with several icons. Only the player clicking the button can see the tray. This area is intended to provide a space-friendly way to allow the addition of game-specific icons. There are multiple icons and 2 buttons available. The use of the icons and buttons is described in the metadata for the game. To add your own icon, copy one of the existing holders (recursively) and move it to an available spot on the tray. Ensure the `dropTarget` property on the holder matches the number at the end of the `id` and also matches the `item` property on the widget. Change the widget as needed to make it the appropriate color (which will change when it is dragged out of its holder unless you copy one of the suit icon holders). Also make sure the widget has the `itemMarker` property set to true. This widgets are managed through a cloning system so the original widget remains in place and a clone is dragged out by the player. When the pieces are returned to the tray, they are simply deleted.
 
 ### messageButton
 _Message_
