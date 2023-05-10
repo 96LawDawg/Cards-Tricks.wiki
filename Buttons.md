@@ -28,7 +28,7 @@ This button is intended to be used after a game is over if players want to start
 ### settings
 _Visuals & Other_
 
-This button is used to change a variety of visual aspects of the game. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray). In addition to those `changeRoutine`s, clicking the button also displays player aids and the [Message](#messageButton) button, if appropriate.
+This button is used to change a variety of visual aspects of the game. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray). In addition to those `changeRoutine`s, clicking the button also displays the [Message](#messageButton) button, if appropriate.
 
 ### settingsDecks
 _Decks & Players_
