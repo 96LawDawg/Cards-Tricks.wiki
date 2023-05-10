@@ -174,7 +174,7 @@ Here is an example with an explanation from the Jass games:
 **Optional**. Used only in connection with [_transferExceptionsRoutine_](#transferExceptionsRoutine). If true, after the [_Transfer Score_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#transferscorebutton) button is pressed, only the routine on the game widget will be used. The normal routine on the button will not run. If false, the routine on the game widget will activate first, then the normal routine on the button will run. 
 
 ### trumps
-**Optional**. Used to automatically set the trump indicator widget to a certain suit when a game always has a set trump suit. Possible values are 1 for clubs, 2 for diamonds, 3 for hearts, and 4 for spades. Note that these values correspond to the `activeFace` of the trump widget and `suit` property in the `cardType`. 
+**Optional**. Used to automatically set the trump indicator widget to a certain suit when a game always has a set trump suit. Possible values are 1 for clubs, 2 for diamonds, 3 for hearts, and 4 for spades. Note that these values correspond to the `activeFace` of the trump widget and **not** the `suit` property in the `cardType`. 
 
 ### trumpIndicator
 **Optional**. When true, this is used to display a pop-up warning to players when the [_Add Card Points_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton) button has been pressed but the trump indicator widget is "".
