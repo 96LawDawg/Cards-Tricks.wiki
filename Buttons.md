@@ -22,8 +22,8 @@ This button is intended to be used after a game is over if players want to start
 1. Erases all existing score values on all seats and scoreboards.
 2. Sets the trick count display (below [Recall & Shuffle](#recallbutton) button) to 0.
 3. Resets all bid information, the trump indicator, the declarer indicator, the variable team widgets, and the turn indicator.
-4. Removes all items taken from the [Items](#itemsbutton) tray and placed in the room.
-5. If the game has a default pre-set trump, that is set.
+4. Deletes all items taken from the [Items](#itemsbutton) tray.
+5. If the game has a default pre-set [trump](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps), that is set.
 
 ### settings
 _Visuals & Other_
