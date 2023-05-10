@@ -105,7 +105,7 @@ This button calculates points on captured cards and enters them into the Card Po
 ### sortButton
 _Sort_
 
-This button takes does the following:
+This button does the following:
 
 1. If this is the first time for this pre-set the player has pressed the button, it prompts the player to choose to sort high-to-low from either right-to-left or left-to-right.
 2. Sorts the cards in the hand of the player (owned by the player in `hand`) first using the [_sort1_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sort1) key on the cards and then by the [_sort2_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#sort2) key.
@@ -115,7 +115,7 @@ This button takes does the following:
 ### takeButton
 _Take_
 
-This button takes does the following:
+This button does the following:
 
 1. Moves all cards from the play area (either the common center holder or the holders by each seat, depending on the `centerShow` property of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) to the `backHolder` for each seat. If the visible mini-holder for captured cards is enabled by `capturedHolder` of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray), then it moves the designated cards to the captured holder. Depending on the setting, some cards may be displayed in the captured holder and some may be face down in the back holder.
 2. Increases the trick count value by one in the `tricksCount` widget below the [_Recall & Shuffle_](#recallButton) button and in the tricks scoreboard (if enabled by `showTricks` in [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray).
@@ -134,4 +134,4 @@ When displayed using the `transferScoreButton` property of [_displayArray_](http
 ### turnButton
 _Turn_
 
-This button takes moves the turn (glowing seat) indicator to the next seat. By default the turn moves clockwise, but this can be changed using the `turnDirection` setting of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray). Optionally, this also calls [_turnRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#turnroutine) on the game widget to implement any special events for that game.
+This button moves the turn (glowing seat) indicator to the next seat. By default the turn moves clockwise, but this can be changed using the `turnDirection` setting of [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray). Optionally, this also calls [_turnRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#turnroutine) on the game widget to implement any special events for that game.
