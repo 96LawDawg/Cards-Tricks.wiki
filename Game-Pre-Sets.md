@@ -13,7 +13,7 @@ The properties are easy to configure and do not require much knowledge of VTT au
 # Custom Properties
 
 ### autoTeam
-**Optional**. In games with variable partnerships, setting this to true will cause the team identifier (the small black, white, and red square near the seat) to automatically switch to the next letter for the first player to play a trick. This is only appropriate when the declarer or bid winner is always the first to play a card.
+**Optional**. Works in connection with the `variableScore` property of the [_settingsDecksArray_](#settingsdecksarray) object. In games with variable partnerships, setting this to true will cause the team identifier (the small black, white, and red square near the seat) to automatically switch to the next letter for the first player to play a trick. This is only appropriate when the declarer or bid winner is always the first to play a card.
 
 ### contractArray
 **Do not use**. This is only for the two Coiffeur Jass games and should not be used for anything else.
