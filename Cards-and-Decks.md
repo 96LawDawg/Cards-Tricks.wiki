@@ -40,7 +40,7 @@ This deck has some elements that should be inherited by other decks:
 
 `cardDefaults`:
  - The `classes` parameter is used to make the cards glide smoothly around the room, even during most movement initiated by routines.
- - The `css` parameter is used to make sure the appearance of the cards look the same no matter what holder they are in and to add a blue border hover effect when the cards are being moused-over in the `hand`.
+ - The `css` parameter is used to make sure the appearance of the cards look the same no matter what holder they are in. This is necessary since the cards use CSS, they inherit the properties of their ancestor widgets, which in the case of the seat holders, would cause a change in appearance if not for this code. This paramater also adds a blue border effect when the cards are being hovered over in the `hand`.
  - The `stagedChangeRoutine` is part of the code used by the `clickPlay` property of the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object.
  - The `clickRoutine` is also part of the click-to-play system.
 
