@@ -46,4 +46,4 @@ The other way you can add widgets to a room is by adding a widget to the "Item" 
 
 10. Make any necessary changes to the metadata of the room to reflect your new game.
 
-11. When you have made the changes, either start a [pull request in GitHub](https://github.com/ArnoldSmith86/virtualtabletop/pulls) (if you know how to do that), or post in the VTT Discord in the [public-library channel](https://discord.com/channels/770758631146782780/789103957938012171) with a link to a room with your changes and a summary of what you did. If you made a change that should be noted in this wiki (for example, the creating of a routine type on a game widget), please let us know.
+11. When you have made the changes, either start a [pull request in GitHub](https://github.com/ArnoldSmith86/virtualtabletop/pulls) (if you know how to do that), or post in the VTT Discord in the [public-library channel](https://discord.com/channels/770758631146782780/789103957938012171) with a link to a room with your changes and a summary of what you did. If you made a change that should be noted in this wiki (for example, creating a new routine type on a game widget), please let us know.
