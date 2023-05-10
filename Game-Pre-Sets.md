@@ -181,7 +181,7 @@ Here is an example with an explanation from the Jass games:
 
 # Custom Routines
 
-These routines activate when `CALL`ed by another routine in the room. When debugging the room, you will get an error notification if the main routine calls one of these routines and it does not exist. That is not a problem; that is just how VTT indicates there was no routine being called.
+These routines activate when `CALL`ed by another routine in the room. The routines are the key to automating many features of the room. However, a pr-set can be designed simply by modifying properties and not adding custom routines. Doing that is much simpler and requires less understanding of VTT coding, but limits that amount of automation available. When debugging the room, you will get an error notification if the main routine calls one of these routines and it does not exist. That is not a problem; that is just how VTT indicates there was no routine being called.
 
 ### dealRoutine
 **Optional**. _Called by: [_Deal_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton)_. No games currently use this. It is available as a possible expansion option.
