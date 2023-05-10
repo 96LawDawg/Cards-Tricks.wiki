@@ -10,7 +10,7 @@ Adding a new game pre-set consists of the following basic steps:
 
 4. Edit the properties and routines on the widget using the guidelines in [Game Pre-Sets](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets).
 
-5. If necessary, make modifications to [Buttons](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons). However, you should not change anything on the buttons themselves as multiple games already rely on the routine. It is best to off-load any special requirements to the new game widget you are creating. There are already multiple off-ramps on existing buttons to call special routines. And if there is a routine that does not have an off-ramp you need, simply add it the following into the JSON of the routine (and change "customNameRoutine" to whatever is appropriate):
+5. If necessary, make modifications to routines. However, you should not change anything on most of the existing widgets themselves as multiple games already rely on those routines. It is best to off-load any special requirements to the new game widget you are creating. There are already multiple off-ramps on existing [buttons](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons) to call special routines. And if there is a routine that does not have an off-ramp you need, simply add the following into the JSON of the routine (and change "customNameRoutine" to whatever is appropriate):
 
 ```
   "var gameID = 'gameID' + ${PROPERTY preSet OF preSetsButton}",
@@ -20,6 +20,8 @@ Adding a new game pre-set consists of the following basic steps:
     "routine": "customNameRoutine"
   }
 ```
+
+Then add the "customNameRoutine" to the new game type widget you created. There are many [examples in this wiki](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#custom-routines) and in the room itself.
 
 6. If necessary, make new buttons or other widgets. If making multiple widgets that can all be used in the same game/group of games, it is best to have one widget be the parent if possible as that simplifies the code. You need to make the widget appear (for your game) and disappear (for all other games) by changing the `scale` to 1 (or some other positive non-0 value) or 0. You set the scale in your game using the [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) object. For example, in Differenzler Jass, a dice is displayed at scale 1 using:
 
