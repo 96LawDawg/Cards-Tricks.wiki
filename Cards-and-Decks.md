@@ -12,7 +12,7 @@ This holder is located off-screen to the right. It is the parent for all deck wi
 
 # Decks
 
-The parent of all decks should set to [_offHolder_](#offholder). If you add a new deck, be sure to include the following property on your deck.
+The parent of all decks should be set to [_offHolder_](#offholder). If you add a new deck, be sure to include the following property on your deck.
 
 ```
 "inheritFrom": {
