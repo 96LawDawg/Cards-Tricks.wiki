@@ -12,7 +12,7 @@ This holder is located off-screen to the right. It is the parent for all deck wi
 
 # Decks
 
-The parent of all decks should be set to [_offHolder_](#offholder). If you add a new deck, be sure to include the following property on your deck.
+The parent of all decks should be set to [_offHolder_](#offholder). If you add a new deck, be sure to include the following property on your deck (see the `cardDefaults` from [_deck1_](#deck1) for an explanation):
 
 ```
 "inheritFrom": {
@@ -27,7 +27,7 @@ Currently available decks include:
 ### crowDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 3
 
-This deck is similar in function (but not appearance) to a deck of Rook cards. The colors and shapes were chosen for this deck based on making them accessible to [color-blind players](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Public-Library-Guidelines#key-principles). It consists of 4 colored/shaped suits of cards with values of 1 - 14. It also includes one "Crow" card. The deck is made entirely using CSS and shapes included in the VTT assets. It uses `inheritFrom` to copy a the `cardDefaults` from [_deck1_](#deck1).
+This deck is similar in function (but not appearance) to a deck of Rook cards. The colors and shapes were chosen for this deck based on making them accessible to [color-blind players](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Public-Library-Guidelines#key-principles). It consists of 4 colored/shaped suits of cards with values of 1 - 14. It also includes one "Crow" card. The deck is made entirely using CSS and shapes included in the VTT assets. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
 
 ### deck1
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 0
@@ -50,7 +50,7 @@ This deck is essentially a mirror image of [_deck1_](#deck1). It uses `inheritFr
 ### tarokyDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 2
 
-This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are clubs, spades, hearts, and diamonds. Each suit consists of 4 face cards. The black suits also have cards 7-10 and the red suits also have cards 1-4. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. These particular tarot card images were chosen due to their availability under copyright.
+This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are clubs, spades, hearts, and diamonds. Each suit consists of 4 face cards. The black suits also have cards 7-10 and the red suits also have cards 1-4. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. These particular tarot card images were chosen due to their availability under copyright. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
 
 ### jokers
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): N/A
