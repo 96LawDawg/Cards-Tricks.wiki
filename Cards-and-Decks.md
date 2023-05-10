@@ -27,7 +27,7 @@ Currently available decks include:
 ### crowDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 3
 
-This deck is similar in function (but not appearance) to a deck of Rook cards. The colors and shapes were chosen for this deck based on making them accessible to [color-blind players](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Public-Library-Guidelines#key-principles). It consists of 4 colored/shaped suits of cards with values of 1 - 14. It also includes one "Crow" card. The deck is made entirely using CSS and shapes included in the VTT assets. It uses `inheritFrom` to copy a couple of properties from [_deck1_](#deck1)
+This deck is similar in function (but not appearance) to a deck of Rook cards. The colors and shapes were chosen for this deck based on making them accessible to [color-blind players](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Public-Library-Guidelines#key-principles). It consists of 4 colored/shaped suits of cards with values of 1 - 14. It also includes one "Crow" card. The deck is made entirely using CSS and shapes included in the VTT assets. It uses `inheritFrom` to copy a the `cardDefaults` from [_deck1_](#deck1).
 
 ### deck1
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 0
