@@ -41,6 +41,9 @@ As you can see from the information provided it, it is possible to create widget
 ### hintText
 **Optional**. This is text that is displayed when the player hovers over the name of the game to the right of the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) button. Must be in the format `"\"Text\\a\\a More text.\""` Use `\\a` to create a new line and `\\a\\a` to create a new line with a blank space.
 
+### hideCardsByType
+**Optional**. This is an array that specifies one or more cards by `cardType` to be removed from play.  The `hideCards` property of [_settingsDecksArray_](### settingsDecksArray) removes all cards with the specified value (two, threes, etc.). By including the `hideCardsByType` property on the game type widget, specific individual cards can be removed. For example if a game needs both red twos removed, then set the value of this array to `["D 02", "H 02"]`.
+
 ### optionsArray
 **Optional**. These are the options the player will see in the drop-down menu when clicking the [_Message_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#messagebutton) button. This is typically used for players to indicate contracts, announcements, and other point-related activities that will be displayed in the activity log. The [_Message_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#messagebutton) button will appear on screen automatically if this property is not null and the button will not be displayed if the property is null. Each entry in the object should contain a "value" entry that is displayed on the activity log and a "text" entry that is displayed on the screen when the player presses the button.
 
