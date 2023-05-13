@@ -49,7 +49,7 @@ This button alternately opens and closes a small menu with several additional bu
 ### bidButton
 _Bid_
 
-This button appears when a player presses one of the white square bid widgets. It is a child of the `chooseValue` widget which holds all of the bid menu buttons. Note that `chooseValue` and its entire system of buttons are actually cloned when a player presses a bid widget so that no players ever actually directly interact with `bidButton`. When pressed, this button erases the clones so that the bid menu system is closed. If public bidding is enabled, this shows the suit and the value of the bid on the Activity Log and otherwise just notes that the player bid in the Activity Log.
+This button appears when a player presses one of the white square bid widgets. It is a child of the `chooseValue` widget which holds all of the bid menu buttons. Note that `chooseValue` and its entire system of buttons are actually cloned when a player presses a bid widget so that no players ever actually directly interact with `bidButton`. When pressed, this button erases the clones so that the bid menu system is closed. If public bidding is enabled (`showPublicBid` property of the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray)), this shows the suit and the value of the bid on the Activity Log and otherwise just notes that the player bid in the Activity Log.
 
 ### dealButton
 _Deal_
