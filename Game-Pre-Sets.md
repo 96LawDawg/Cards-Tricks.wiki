@@ -162,10 +162,13 @@ Here is an example with an explanation from the Jass games:
 ```
 
 ### sort1
-**Optional**. Used as the primary sort key when the [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton) button is pressed. This value should correspond to the appropriate property on the deck being used. Although this is optional, it must be included for the `Sort` button to work. The game widgets do not automatically use the sort keys from "Default".
+**Optional**. Used as the primary sort key when the [Sort](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton) button is pressed. This value should correspond to the appropriate property on the deck being used. Although this is optional, it must be included for the `Sort` button to work. The game widgets do not automatically use the sort keys from "Default".
 
 ### sort2
-**Optional**. Used as the secondary sort key when the [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton) button is pressed. This value should correspond to the appropriate property on the deck being used. Although this is optional, it must be included for the `Sort` button to work. The game widgets do not automatically use the sort keys from "Default".
+**Optional**. Used as the secondary sort key when the [Sort](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton) button is pressed. This value should correspond to the appropriate property on the deck being used. Although this is optional, it must be included for the `Sort` button to work. The game widgets do not automatically use the sort keys from "Default".
+
+### trumpFaces
+**Optional**. Used to prevent resetting of the temporary scoreboard between rounds (after pressing the [Recall & Shuffle](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton) button). In most cases, this scoreboard should be reset. But in Spades, this scoreboard is used to record bags and needs that information to remain available throughout the entire game.
 
 ### trumpFaces
 **Optional**. Used as the available faces on the `trump` widget in the lower-left of the screen. By default, the faces are "", clubs, diamonds, hearts, spades, and No Trump. The faces of the widget can be changed as needed for each game type. Changing this will not change the options available to players using the bid buttons but may interfere with certain automatic scorekeeping routines.
