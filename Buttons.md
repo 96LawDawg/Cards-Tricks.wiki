@@ -46,6 +46,11 @@ This button alternately opens and closes a small menu with several additional bu
  - `Show Bid` button. Works in connection with the `showPublicBid` property of the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object. When pressed, it reveals the bid widgets for the player that pressed the button.
  - `Show Arrow` button. When clicked, it alternately shows and hides a black and white arrow widget on the left side of the hand. This is used in some Jass games to indicate whether trumps are in ascending or descending order.
 
+### bidButton
+_Bid_
+
+This button appears when a player presses one of the white square bid widgets. It is a child of the `chooseValue` widget which holds all of the bid menu buttons. Note that `chooseValue` and its entire system of buttons are actually cloned when a player presses a bid widget so that no players ever actually directly interact with `bidButton`. When pressed, this button erases the clones so that the bid menu system is closed. If public bidding is enabled, this shows the suit and the value of the bid on the Activity Log and otherwise just notes that the player bid in the Activity Log.
+
 ### dealButton
 _Deal_
 
