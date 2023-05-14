@@ -8,7 +8,7 @@ Adding a new game pre-set consists of the following basic steps:
 
 3. Copy the widget and give it a new `text` property that is the name of the game.
 
-4. Edit the properties and routines on the widget using the guidelines in [Game Pre-Sets](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets).
+4. Edit the properties on the widget using the guidelines in [Game Pre-Sets](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets).
 
 5. If necessary, make modifications to routines. However, you should not change anything on most of the existing widgets themselves as multiple games already rely on those routines. It is best to off-load any special requirements to the new game widget you are creating. There are already multiple off-ramps on existing [buttons](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons) to call special routines. And if there is a routine that does not have an off-ramp you need, simply add the following into the JSON of the routine (and change "customNameRoutine" to whatever is appropriate):
 
