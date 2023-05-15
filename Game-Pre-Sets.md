@@ -183,6 +183,9 @@ Here is an example with an explanation from the Jass games:
 ### trumpIndicator
 **Optional**. When true, this is used to display a pop-up warning to players when the [Add Card Points](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton) button has been pressed but the trump indicator widget is "".
 
+### versionX
+**Optional**. When used, replace X with a number indicating the version. This is an object containing each property name that should be replaced when changing versions along with the expected values of that property for that version. Activated by pressing the [Versions](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#versionsbutton) button. Works in connection with [_versionArray_](#versionarray) and [_versionProperties_](versionproperties).
+
 # Custom Routines
 
 These routines activate when `CALL`ed by another routine in the room. The routines are the key to automating many features of the room. However, a pr-set can be designed simply by modifying properties and not adding custom routines. Doing that is much simpler and requires less understanding of VTT coding, but limits that amount of automation available. When debugging the room, you will get an error notification if the main routine calls one of these routines and it does not exist. That is not a problem; that is just how VTT indicates there was no routine being called.
