@@ -38,7 +38,7 @@ This button is used to change a variety of game elements and mechanics. When the
 ### versionsButton
 _Versions_
 
-This button only appears on some pre-sets. It is used to make minor changes to certain game elements. This is used in place of a separate entry on the pre-sets list in order to avoid overcrowding that list with games that are substantially identical but with a minor variation. Works in connection with the [_versionX_](), [_versionArray_](), and [_versionProperties_]() properties. When the button is clicked, it shows the player a drop-down menu of available versions. For example, in Crow, the players can choose from 180-point scoring or 200-point scoring.
+This button only appears on some pre-sets. It is used to make minor changes to certain game elements. This is used in place of a separate entry on the pre-sets list in order to avoid overcrowding that list with games that are substantially identical but with a minor variation. Works in connection with the [_versionX_](), [_versionArray_](), and [_versionProperties_]() properties. When the button is clicked, it shows the player a drop-down menu of available versions. For example, in Crow, the players can choose from 180-point scoring or 200-point scoring. When players choose a new version, certain existing properties are overwritten on the game type widget using the properties associated with the version1, version2, or version3, etc. object.
 
 # During Play
 
