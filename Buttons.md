@@ -35,6 +35,10 @@ _Decks & Players_
 
 This button is used to change a variety of game elements and mechanics. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray). In addition to those `changeRoutine`s, clicking the button also displays the [Message](#messageButton) button, if appropriate.
 
+### versionsButton
+_Versions_
+
+This button only appears on some pre-sets. It is used to make minor changes to certain game elements. This is used in place of a separate entry on the pre-sets list in order to avoid overcrowding that list with games that are substantially identical but with a minor variation. Works in connection with the [_versionX_](), [_versionArray_](), and [_versionProperties_]() properties. When the button is clicked, it shows the player a drop-down menu of available versions. For example, in Crow, the players can choose from 180-point scoring or 200-point scoring.
 
 # During Play
 
