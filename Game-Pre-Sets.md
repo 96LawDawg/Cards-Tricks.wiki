@@ -194,10 +194,10 @@ Here is an example with an explanation from the Jass games:
 These routines activate when `CALL`ed by another routine in the room. The routines are the key to automating many features of the room. However, a pr-set can be designed simply by modifying properties and not adding custom routines. Doing that is much simpler and requires less understanding of VTT coding, but limits that amount of automation available. When debugging the room, you will get an error notification if the main routine calls one of these routines and it does not exist. That is not a problem; that is just how VTT indicates there was no routine being called.
 
 ### dealRoutine
-**Optional**. _Called by: [_Bid_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton)_. This routine is called when a player presses the green `Bid` button on the bid widget menu. For example, in Spades, this enters calculates the combined team bid and enters in on the trick taking scoreboard.
+**Optional**. _Called by: [_Bid_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton)_. This routine is called when a player presses the green `Bid` button on the bid widget menu. For example, in Spades, this calculates the combined team bid and enters in on the trick taking scoreboard.
 
 ### dealRoutine
-**Optional**. _Called by: [_Deal_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton)_. No games currently use this. It is available as a possible expansion option.
+**Optional**. _Called by: [_Deal_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton)_. This routine is called at the end of the dealing process. For example, in State, this does the entire deal over again so that players get the starting cards they are supposed to have instead of random cards. 
 
 ### preSetExceptionsRoutine
 **Optional**. _Called by: [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the `preSetExceptionsRoutine` located there.
