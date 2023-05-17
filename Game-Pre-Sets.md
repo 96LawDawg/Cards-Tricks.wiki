@@ -199,9 +199,6 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 ### centerLeaveRoutine
 **Optional**. _Called by: N/A (when card enters `centerHolder`. This routine is called when a card leaves the common center holder. For example, in State, this calculates the total points currently played into the holder. However, since this is identical to what happens in State when a card enters, this does not duplicate the code and just simply calls the other routine.
 
-### centerLeaveRoutine
-**Optional**. _Called by: [_Bid_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton)_. This routine is called when a player presses the green `Bid` button on the bid widget menu. For example, in Spades, this calculates the combined team bid and enters in on the trick taking scoreboard.
-
 ### dealRoutine
 **Optional**. _Called by: [_Bid_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton)_. This routine is called when a player presses the green `Bid` button on the bid widget menu. For example, in Spades, this calculates the combined team bid and enters in on the trick taking scoreboard.
 
