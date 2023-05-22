@@ -231,8 +231,10 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 **Optional**. _Called by: [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton)_. This routine is called **before** the normal sort has been run. For example, this is used in the Mighty to specify how the Might and Ripper cards should be sorted as that depends on what suit is set as trumps.
 
 ### takeRoutine
-**Optional**. _Called by: [_Take (special)_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takespecialbutton)_. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
+**Optional**. _Called by: [_Take_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton)_. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
 
+### takeSpecialRoutine
+**Optional**. _Called by: [_Take (special)_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takespecialbutton)_. This routine is called by a special purpose button that replaces the regular [_Take_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton) button. For example, in 99, the cards in the regular holders by the seats need to be left in place for bidding.
 
 ### transferExceptionsRoutine
 **Optional**. _Called by: [_Transfer Score_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#transferscorebutton)_. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the Totals row minus the Card Points row for each player into the current round on the main scoreboard.
