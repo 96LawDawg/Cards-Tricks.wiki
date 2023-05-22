@@ -114,6 +114,11 @@ This button calculates points on captured cards and enters them into the Card Po
 7. The score is entered on the Card Points line of the temporary (small) scoreboard for each seat.
 8. Finally, the routine determines whether any players are on ad hoc variable teams. The routine examines the `teamGroup` widget for each seat. Variable team scoring is off and the team widgets are hidden by default, but that can be changed by setting the `variableScore` property of [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) to true. For any seats that have matching letters on the variable team indicator widget, the scores are aggregated and then entered on the Card Points line of the temporary (small) scoreboard. If the game has fixed partnerships (North-South and East-West), then the scoreboard widgets handle the team score aggregation automatically.
 
+### scoreSpecialButton
+_Score_
+
+This button calculates scores using whatever special formula is in place for the preset. It is an alternative to and replaces the [Add Points Button](#scorebutton) button.
+
 ### sortButton
 _Sort_
 
@@ -133,6 +138,11 @@ This button does the following:
 2. Increases the trick count value by one in the `tricksCount` widget below the [_Recall & Shuffle_](#recallButton) button and in the tricks scoreboard (if enabled by `showTricks` in [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray)).
 3. Sets the turn to the player that pressed the button to lead the next trick.
 4. Allows for a call to [_takeRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#takeroutine) to take any special actions based on the game widget.
+
+### TakeSpecialButton
+_Take (special)_
+
+This button calculates moves cards and calculates tricks using whatever special formula is in place for the preset. It is an alternative to and replaces the [Take](#takebutton) button.
 
 ### transferScoreButton
 _Transfer Score_
