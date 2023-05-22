@@ -221,6 +221,9 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 ### scoreExceptionsRoutine
 **Optional**. _Called by: [_Add Card Points_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton)_. This routine is called after the points are calculated using the normal button routine. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with either the variable `${result}` or `${points}`. They are equivalent. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Hearts, this routine is used to add the 13 points for value of the queen of spades to the player that captured that card.
 
+### scoreSpecialRoutine
+**Optional**. _Called by: [_Score_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorespecialbutton)_. This routine is called by a special purpose button that replaces the [_Add Card Points_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton) button in some games. It is used when card points do not matter. For example, in Israeli Whist, only tricks matter and this alternate button and routine is used.
+
 ### sortExceptionsRoutine
 **Optional**. _Called by: [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton)_. This routine is called **after** the normal sort (using the [_sort1_](#sort1) and [_sort2_](#sort2) properties) has been run. For example, this is used in the Jass games to sort the cards in the trump suit in a different way than the cards in the non-trump suits.
 
@@ -228,7 +231,8 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 **Optional**. _Called by: [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton)_. This routine is called **before** the normal sort has been run. For example, this is used in the Mighty to specify how the Might and Ripper cards should be sorted as that depends on what suit is set as trumps.
 
 ### takeRoutine
-**Optional**. _Called by: [_Take_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton)_. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
+**Optional**. _Called by: [_Take (special)_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takespecialbutton)_. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
+
 
 ### transferExceptionsRoutine
 **Optional**. _Called by: [_Transfer Score_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#transferscorebutton)_. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the Totals row minus the Card Points row for each player into the current round on the main scoreboard.
