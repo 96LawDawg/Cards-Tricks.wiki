@@ -2,7 +2,7 @@ The purpose of this wiki entry is to assist game developers with adding new game
 
 Adding a new game pre-set consists of the following basic steps:
 
-1. In the Cards-Tricks room in the Public Library, view the room in the JSON Editor using ctrl-J.
+1. In the Card Games room in the Public Library, view the room in the JSON Editor using ctrl-J.
 
 2. Find a game pre-set (a blue and white widget off-screen to the left with an `id` `gameIDx` where "x" is a number from 0 to n. Try to find an existing widget that is as close as possible in rules and mechanics of an existing game.
 
