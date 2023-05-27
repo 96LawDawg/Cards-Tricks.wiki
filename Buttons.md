@@ -25,7 +25,7 @@ This button is intended to be used after a game is over if players want to start
 4. Deletes all items taken from the [Items](#itemsbutton) tray.
 5. If the game has a default pre-set [trump](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps), that is set.
 
-The button also has some code on it used to minimize the changes reported on GitHub between different versions. These changes set the name of the piles used in the two deck holders and set all `z` values to null. When doing game development, be sure this is the last button you press before saving.
+The button also has some code on it used to minimize the changes reported on GitHub between different versions. These changes set the name of the piles used in the two deck holders to `pile` and `pile2` and set all `z` values to null. When doing game development, be sure this is the last button you press before saving.
 
 ### settings
 _Visuals & Other_
