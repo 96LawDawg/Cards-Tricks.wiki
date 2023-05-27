@@ -1,4 +1,4 @@
-This page describes many of the key buttons (and other clickable widgets) available in the Cards-Tricks room. Not all buttons are included as the focus of this page is on how the button routines can be modified or enhanced to support additional pre-set games.  For purposes of this discussion, the buttons are divided into 2 categories: those used before and after play and those used during play. Within each category, the buttons are listed alphabetically by widget `id` with the text that appears on the button in italics direclty below the `id`.
+This page describes many of the key buttons (and other clickable widgets) available in the Card Games room. Not all buttons are included as the focus of this page is on how the button routines can be modified or enhanced to support additional pre-set games.  For purposes of this discussion, the buttons are divided into 2 categories: those used before and after play and those used during play. Within each category, the buttons are listed alphabetically by widget `id` with the text that appears on the button in italics directly below the `id`.
 
 # Before and After Play
 
@@ -76,7 +76,7 @@ _Message_
 
 This button opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_messageArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#messagearray) object. Either the full message, or simply a comment that the player has entered a message, appears is the activity log as set by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object on the game widget.
 
-Some elements of the Cards-Tricks room are not easily changed. For example, a basic premise of the room is that the standard 4 suits of the French-suited deck will be used when bidding. So the bid menu buttons use those symbols. If your game requires bidding with different suits, then this button and the `messageArray` settings are how incorporate that. You can, however, have the trump indicator reflect the suits you are using by changing the [_trumpFaces_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpfaces) on the game type widget.
+Some elements of the Card Games room are not easily changed. For example, a basic premise of the room is that the standard 4 suits of the French-suited deck will be used when bidding. So the bid menu buttons use those symbols. If your game requires bidding with different suits, then this button and the `messageArray` settings are how incorporate that. You can, however, have the trump indicator reflect the suits you are using by changing the [_trumpFaces_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpfaces) on the game type widget.
 
 ### playerAidButton
 _Show/Hide Player Aid_
