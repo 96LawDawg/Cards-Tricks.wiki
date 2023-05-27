@@ -1,4 +1,4 @@
-A couple of widgets maintained off-screen are key to properly implementing the cards and decks used in the Cards-Tricks room. There are also a couple of other off-screen widgets in the same area unrelated to cards and they are described in [Other Widgets](https://github.com/96LawDawg/Cards-Tricks/wiki/Other-Widgets).
+A couple of widgets maintained off-screen are key to properly implementing the cards and decks used in the Card Games room. There are also a couple of other off-screen widgets in the same area unrelated to cards and they are described in [Other Widgets](https://github.com/96LawDawg/Cards-Tricks/wiki/Other-Widgets).
 
 # Miscellaneous Widgets
 
