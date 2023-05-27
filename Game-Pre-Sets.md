@@ -201,46 +201,46 @@ Here is an example with an explanation from the Jass games:
 These routines activate when `CALL`ed by another routine in the room. The routines are the key to automating many features of the room. However, a pre-set can be designed simply by modifying properties and not adding custom routines. Doing that is much simpler and requires less understanding of VTT coding, but limits that amount of automation available. When debugging the room, you will get an error notification if the main routine calls one of these routines and it does not exist. That is not a problem; that is just how VTT indicates there was no routine being called.
 
 ### centerEnterRoutine
-**Optional**. _Called by: N/A (when card enters `centerHolder`. This routine is called when a card is played into the common center holder. For example, in State, this calculates the total points currently played into the holder.
+**Optional**. _Called by: N/A (when card enters `centerHolder`)_. This routine is called when a card is played into the common center holder. For example, in State, this calculates the total points currently played into the holder.
 
 ### centerLeaveRoutine
-**Optional**. _Called by: N/A (when card enters `centerHolder`. This routine is called when a card leaves the common center holder. For example, in State, this calculates the total points currently played into the holder. However, since this is identical to what happens in State when a card enters, this does not duplicate the code and just simply calls the other routine.
+**Optional**. _Called by: N/A (when card enters `centerHolder`)_. This routine is called when a card leaves the common center holder. For example, in State, this calculates the total points currently played into the holder. However, since this is identical to what happens in State when a card enters, this does not duplicate the code and just simply calls the other routine.
 
 ### dealRoutine
-**Optional**. _Called by: [_Bid_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton)_. This routine is called when a player presses the green `Bid` button on the bid widget menu. For example, in Spades, this calculates the combined team bid and enters in on the trick taking scoreboard.
+**Optional**. _Called by: [Bid](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton)_. This routine is called when a player presses the green `Bid` button on the bid widget menu. For example, in Spades, this calculates the combined team bid and enters in on the trick taking scoreboard.
 
 ### dealRoutine
-**Optional**. _Called by: [_Deal_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton)_. This routine is called at the end of the dealing process. For example, in State, this does the entire deal over again so that players get the starting cards they are supposed to have instead of random cards. 
+**Optional**. _Called by: [Deal](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton)_. This routine is called at the end of the dealing process. For example, in State, this does the entire deal over again so that players get the starting cards they are supposed to have instead of random cards. 
 
 ### preSetExceptionsRoutine
-**Optional**. _Called by: [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the `preSetExceptionsRoutine` located there.
+**Optional**. _Called by: [Game](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the `preSetExceptionsRoutine` located there.
 
 ### recallRoutine
-**Optional**. _Called by: [_Recall & Shuffle_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#recallbutton)_. No games currently use this. It is available as a possible expansion option.
+**Optional**. _Called by: [Recall & Shuffle](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#recallbutton)_. No games currently use this. It is available as a possible expansion option.
 
 ### resetRoutine
-**Optional**. _Called by: [_Reset Scores_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#resetscoresbutton)_. This routine is called as part of the overall resetting of the scores. For example, this is used in Coiffeur Jass to reset the specialized scoreboard used in that game.
+**Optional**. _Called by: [Reset Scores](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#resetscoresbutton)_. This routine is called as part of the overall resetting of the scores. For example, this is used in Coiffeur Jass to reset the specialized scoreboard used in that game.
 
 ### scoreExceptionsRoutine
-**Optional**. _Called by: [_Add Card Points_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton)_. This routine is called after the points are calculated using the normal button routine. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with either the variable `${result}` or `${points}`. They are equivalent. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Hearts, this routine is used to add the 13 points for value of the queen of spades to the player that captured that card.
+**Optional**. _Called by: [Add Card Points](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton)_. This routine is called after the points are calculated using the normal button routine. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with either the variable `${result}` or `${points}`. They are equivalent. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Hearts, this routine is used to add the 13 points for value of the queen of spades to the player that captured that card.
 
 ### scoreSpecialRoutine
-**Optional**. _Called by: [_Score_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorespecialbutton)_. This routine is called by a special purpose button that replaces the [_Add Card Points_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton) button in some games. It is used when card points do not matter. For example, in Israeli Whist, only tricks matter and this alternate button and routine is used.
+**Optional**. _Called by: [Score](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorespecialbutton)_. This routine is called by a special purpose button that replaces the [_Add Card Points_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton) button in some games. It is used when card points do not matter. For example, in Israeli Whist, only tricks matter and this alternate button and routine is used.
 
 ### sortExceptionsRoutine
-**Optional**. _Called by: [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton)_. This routine is called **after** the normal sort (using the [_sort1_](#sort1) and [_sort2_](#sort2) properties) has been run. For example, this is used in the Jass games to sort the cards in the trump suit in a different way than the cards in the non-trump suits.
+**Optional**. _Called by: [Sort](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton)_. This routine is called **after** the normal sort (using the [_sort1_](#sort1) and [_sort2_](#sort2) properties) has been run. For example, this is used in the Jass games to sort the cards in the trump suit in a different way than the cards in the non-trump suits.
 
 ### sortPreExceptionsRoutine
-**Optional**. _Called by: [_Sort_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton)_. This routine is called **before** the normal sort has been run. For example, this is used in the Mighty to specify how the Might and Ripper cards should be sorted as that depends on what suit is set as trumps.
+**Optional**. _Called by: [Sort](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#sortbutton)_. This routine is called **before** the normal sort has been run. For example, this is used in the Mighty to specify how the Might and Ripper cards should be sorted as that depends on what suit is set as trumps.
 
 ### takeRoutine
-**Optional**. _Called by: [_Take_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton)_. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
+**Optional**. _Called by: [Take](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton)_. This is used to automate game-specific actions needed at the end of a trick. For example, in Coiffeur Jass, this flips the direction arrow when the contract is slalom.
 
 ### takeSpecialRoutine
-**Optional**. _Called by: [_Take (special)_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takespecialbutton)_. This routine is called by a special purpose button that replaces the regular [_Take_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton) button. For example, in 99, the cards in the regular holders by the seats need to be left in place for bidding.
+**Optional**. _Called by: [Take (special)](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takespecialbutton)_. This routine is called by a special purpose button that replaces the regular [_Take_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton) button. For example, in 99, the cards in the regular holders by the seats need to be left in place for bidding.
 
 ### transferExceptionsRoutine
-**Optional**. _Called by: [_Transfer Score_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#transferscorebutton)_. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the Totals row minus the Card Points row for each player into the current round on the main scoreboard.
+**Optional**. _Called by: [Transfer Score](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#transferscorebutton)_. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the Totals row minus the Card Points row for each player into the current round on the main scoreboard.
 
 ### turnRoutine
-**Optional**. _Called by: [_Turn_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#turnbutton)_. No games currently use this. It is available as a possible expansion option.
+**Optional**. _Called by: [Turn](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#turnbutton)_. No games currently use this. It is available as a possible expansion option.
