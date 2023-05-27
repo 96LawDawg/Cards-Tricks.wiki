@@ -49,6 +49,11 @@ This deck has some elements that should be inherited by other decks:
 
 This deck is essentially a mirror image of [_deck1_](#deck1). It uses `inheritFrom` to copy all of the information from `deck1`. This deck is activated in conjunction with `deck1` when a game uses two decks.
 
+### spanishDeck
+[_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 4
+
+This is a 48-card deck of with 4 suits (clubs, coins, cups, and swords) numbered from 1-12. The corner indices are made in the same way as deck1. The layout of the suits on each card is defined in a unique SVG just for that card. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
+
 ### tarokyDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 2
 
