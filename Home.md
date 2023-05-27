@@ -40,7 +40,7 @@ The other way you can add widgets to a room is by adding a widget to the "Item" 
 
 7. If specialized player aids are appropriate, see the information in [_playerAidButton_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#playeraidbutton).
 
-8. You can also add some instructions for how to use the room when players hover over the name of the game in the upper left using the [_hintText_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#hinttext) property.
+8. You should also add some instructions for how to use the room when players hover over the name of the game in the upper left using the [_hintText_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#hinttext) property.
 
 9. If you need to modify the properties of existing cards or deck, or to create a new deck, see the information in [Cards and Decks](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks).
 
