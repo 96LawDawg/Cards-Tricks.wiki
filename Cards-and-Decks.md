@@ -52,7 +52,7 @@ This deck is essentially a mirror image of [_deck1_](#deck1). It uses `inheritFr
 ### spanishDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 4
 
-This is a 48-card deck of with 4 suits (clubs, coins, cups, and swords) numbered from 1-12. The corner indices are made in the same way as deck1. The layout of the suits on each card is defined in a unique SVG just for that card. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
+This is a 48-card deck of with 4 suits (clubs, coins, cups, and swords) numbered from 1-12. The corner indices are made in the same way as [_deck1_](#deck1). The layout of the suits on each card is defined in a unique SVG just for that card. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
 
 ### tarokyDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 2
@@ -68,6 +68,6 @@ This is a deck consisting only of 4 joker cards. This deck is not used on its ow
 
 Cards are created using the `faceTemplates` and `cardTypes` properties of the decks. For more information, see the [VTT wiki](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Cards-and-Decks). For purposes of this room, there are several important properties to keep in mind when making a new game or new deck.
 
-Generally, the 'rank' property is the index that will appear on the corner of the card. The `suit` property is used as one of the sorting keys. Other sort keys will depend on the game. For example, on the default deck, suit is the primary sort key (and the suits alternate black/red/black/red to help keep cards visually distinct in the hand). Another sort key is `sortDefault`. But other sort keys have been added, including `sortJassTrump`, `sortDoppel`, `sortAceTen`, and `sortCoincheTrump`. You can add any additional sort keys you may need on each card in the `cardTypes`. Please preface any new sort keys with the word "sort" as in the existing samples.
+Generally, the 'rank' property is the index that will appear on the corner of the card. The `suit` property is used as one of the sorting keys. Other sort keys will depend on the game. For example, on the default deck, suit is a primary sort key (and the suits alternate black/red/black/red to help keep cards visually distinct in the hand). Another sort key is `sortDefault`. But other sort keys have been added, including `sortJassTrump`, `sortDoppel`, `sortAceTen`, and `sortCoincheTrump`. You can add any additional sort keys you may need on each card in the `cardTypes`. Please preface any new sort keys with the word "sort" as in the existing samples unless sorting by suit, in which case preface with the word "suit."
 
 The other important element is the `order` property. This property is used in conjunction with the [Add Score Points](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton) button and the [_scoreSystem_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#scoresystem) property on game type widgets. The `order` is the order in which the cards are listed in the `scoreSystem` array. If you are adding a game that does not count points in tricks (for example the game Spades) then the `order` property is not important.
