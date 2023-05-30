@@ -52,7 +52,9 @@ This is an array that lists the colors to be used in `svgReplaces` to change fro
 ```
 
 ### deckSuitsImage
-This is an array 
+This is an array that lists the images that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. For example:
+
+```
   "deckSuitsImage": [
     "i/icons/clubs.svg",
     "i/icons/diamonds.svg",
@@ -61,6 +63,12 @@ This is an array
     "",
     ""
   ],
+```
+
+### deckSuitsText
+This is an array that lists the text that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. For example:
+
+```
   "deckSuitsText": [
     "",
     "",
@@ -69,6 +77,12 @@ This is an array
     "No\nTrump",
     "All\nTrump"
   ],
+```
+
+### deckSuitsUni
+This is an array that lists the Unicode that will be displayed in the activity log. There is not always a perfect Unicode that represents the symbol, but the Unicode is necessary in order to keep the activity log display short. List the Unicode in the same order from top left to bottom right used for the other suit bid system widgets. For example:
+
+```
   "deckSuitsUni": [
     "♣",
     "♦",
@@ -77,10 +91,12 @@ This is an array
     "NT",
     "AT"
   ],
-  "deckType": 0,
+```
 
+### deckType
+This is a whole number that corresponds to the deck number as listed below. This is only used in the bid system.
 
-Currently available decks include:
+## Included Decks
 
 ### crowDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 3
