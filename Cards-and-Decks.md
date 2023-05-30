@@ -22,6 +22,64 @@ The parent of all decks should be set to [_offHolder_](#offholder). If you add a
 }
 ```
 
+## Important Deck Properties
+
+Each of the example properties listed below comes from the default deck. If adding a new deck, make the appropriate adjustment.
+
+### deckSuits
+This is an array that lists the 'names' of the suits. This is used to pass the `message` property to the activity log in the `bids` widget. Only a few games use this. Example:
+
+```
+ "deckSuits": [
+    "clubs",
+    "diamonds",
+    "spades",
+    "hearts"
+  ],
+```
+### deckSuitsColor
+This is an array that lists the colors to be used in `svgReplaces` to change from the default color in an SVG image. This is only used in the bid system widgets. Note that this only works if the color being changed is called `currentColor` (as is the case with most default images that are VTT assets). Some decks (for example, Spanish and German) do not use this as their colors are specified in the SVG file and are not just black. For example:
+
+```
+  "deckSuitsColor": [
+    "",
+    "#e50932",
+    "",
+    "#e50932",
+    "",
+    ""
+  ],
+```
+
+### deckSuitsImage
+This is an array 
+  "deckSuitsImage": [
+    "i/icons/clubs.svg",
+    "i/icons/diamonds.svg",
+    "i/icons/spades.svg",
+    "i/icons/hearts.svg",
+    "",
+    ""
+  ],
+  "deckSuitsText": [
+    "",
+    "",
+    "",
+    "",
+    "No\nTrump",
+    "All\nTrump"
+  ],
+  "deckSuitsUni": [
+    "♣",
+    "♦",
+    "♠",
+    "♥",
+    "NT",
+    "AT"
+  ],
+  "deckType": 0,
+
+
 Currently available decks include:
 
 ### crowDeck
