@@ -29,7 +29,7 @@ This should be included on all decks (see the `cardDefaults` from [_deck1_](#dec
 }
 ```
 
-Each of the example properties listed below comes from the default deck. If adding a new deck, make the appropriate adjustment.
+Each of the examples listed in the properties below come from [_deck1_](#deck1).The following properties are only used by the bidding system widgets. If adding a new deck that will use the bidding system, add the following properties with the appropriate adjustments. If the new deck will not use the bidding system, the following properties do not have to be included on the deck.
 
 ### deckSuits
 This is an array that lists the 'names' of the suits. This is used to pass the `message` property to the activity log in the `bids` widget. Only a few games use this. Example:
