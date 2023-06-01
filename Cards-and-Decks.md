@@ -31,8 +31,30 @@ This should be included on all decks (see the `cardDefaults` from [_deck1_](#dec
 
 Each of the examples listed in the properties below come from [_deck1_](#deck1).The following properties are only used by the bidding system widgets. If adding a new deck that will use the bidding system, add the following properties with the appropriate adjustments. If the new deck will not use the bidding system, the following properties do not have to be included on the deck.
 
+### deckDiceFaces
+This is an array that is used to populate the `suitDice` widget. The dice can be used to randomly pick a suit. This setting makes the dice images adapt to the active deck. Example from the standard deck:
+
+```
+"deckDiceFaces": [
+    {
+      "image": "i/icons/clubs.svg"
+    },
+    {
+      "image": "i/icons/diamonds.svg",
+      "deckSuitColor": "#e50932"
+    },
+    {
+      "image": "i/icons/spades.svg"
+    },
+    {
+      "image": "i/icons/hearts.svg",
+      "deckSuitColor": "#e50932"
+    }
+  ],
+```
+
 ### deckSuits
-This is an array that lists the 'names' of the suits. This is used to pass the `message` property to the activity log in the `bids` widget. Only a few games use this. Example:
+This is an array that lists the 'names' of the suits. This is used to pass the `message` property to the activity log in the `bids` widget. Only a few games use this. Example from the standard deck:
 
 ```
  "deckSuits": [
@@ -43,7 +65,7 @@ This is an array that lists the 'names' of the suits. This is used to pass the `
   ],
 ```
 ### deckSuitsColor
-This is an array that lists the colors to be used in `svgReplaces` to change from the default color in an SVG image. This is only used in the bid system widgets. Note that this only works if the color being changed is called `currentColor` (as is the case with most default images that are VTT assets). Some decks (for example, Spanish and German) do not use this as their colors are specified in the SVG file and are not just black. For example:
+This is an array that lists the colors to be used in `svgReplaces` to change from the default color in an SVG image. This is used in the bid system widgets and by the trump indicator. Note that this only works if the color being changed is called `currentColor` (as is the case with most default images that are VTT assets). Some decks (for example, Spanish and German) do not use this as their colors are specified in the SVG file and are not just black. Example from the standard deck:
 
 ```
   "deckSuitsColor": [
@@ -57,7 +79,7 @@ This is an array that lists the colors to be used in `svgReplaces` to change fro
 ```
 
 ### deckSuitsImage
-This is an array that lists the images that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. For example:
+This is an array that lists the images that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. This is also used by the trump indicator. Example from the standard deck:
 
 ```
   "deckSuitsImage": [
@@ -71,7 +93,7 @@ This is an array that lists the images that will be displayed in the bid system 
 ```
 
 ### deckSuitsText
-This is an array that lists the text that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. For example:
+This is an array that lists the text that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. This is also used by the trump indicator. Example from the standard deck:
 
 ```
   "deckSuitsText": [
@@ -85,7 +107,7 @@ This is an array that lists the text that will be displayed in the bid system wi
 ```
 
 ### deckSuitsUni
-This is an array that lists the Unicode that will be displayed in the activity log. There is not always a perfect Unicode that represents the symbol, but the Unicode is necessary in order to keep the activity log display short. List the Unicode in the same order from top left to bottom right used for the other suit bid system widgets. For example:
+This is an array that lists the Unicode that will be displayed in the activity log. There is not always a perfect Unicode that represents the symbol, but the Unicode is necessary in order to keep the activity log display short. List the Unicode in the same order from top left to bottom right used for the other suit bid system widgets. Example for the standard deck:
 
 ```
   "deckSuitsUni": [
