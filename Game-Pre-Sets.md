@@ -24,7 +24,7 @@ There are a few unimportant properties on some game pre-sets that are used only 
 **Optional**. For games that use the trump indicator widget, this sets the limit on the number of `faces` (but they are not actually faces in the way that VTT implements faces). Each face is created using the [_deckSuitsColor_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitscolor), [_deckSuitsImage_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitsimage), and [_deckSuitsText_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitstext) properties of the active deck. The number in the `customFaceCount` property is the upper boundary on the items used in those array properties. For example, the default value is 6. That corresponds to the following that will be displayed on the trump widget each time it is clicked:
 
      | Value  | Displayed  |
-     | -----  | -------------- |
+     | -----  | ---------- |
      | 0 |blank|
      | 1 |club symbol|
      | 2 |diamond symbol|
