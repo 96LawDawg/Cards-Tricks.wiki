@@ -20,6 +20,20 @@ There are a few unimportant properties on some game pre-sets that are used only 
 ### capturedArray
 **Optional**. For games that require certain cards to be displayed face-up after they are taken in tricks, this object can be used to automatically move those cards to the small display at each seat showing captured cards. This happens as soon as the [Take](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton) button is pressed. Works in connection with the `capturedHolder` property of the [_settingsArray_](#settingsArray) object. The object consists of 3 arrays. The first array should either be blank or have a single entry `"all"`. If set to `"all"`, the second and third arrays are ignored. If the first array is not `"all"`, then the cards and suits specified in the second and third arrays will be moved to the captured cards display. The second array is used to list individual cards by their `cardType`. For example, "C 01" is the ace of clubs and "H 3Q" is the queen of hearts. Finally, entire suits can be specified in the third array using the values of 1 for clubs, 2 for diamonds, 3 for spades, and 4 for hearts. The second and third arrays can be used at the same time and all cards meeting either condition would be displayed.
 
+### customFaceCount
+**Optional**. For games that use the trump indicator widget, this sets the limit on the number of `faces` (but they are not actually faces in the way that VTT implements faces). Each face is created using the [_deckSuitsColor_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitscolor), [_deckSuitsImage_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitsimage), and [_deckSuitsText_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitstext) properties of the active deck. The number in the `customFaceCount` property is the upper boundary on the items used in those array properties. For example, the default value is 6. That corresponds to the following that will be displayed on the trump widget each time it is clicked:
+
+     | Value  | Displayed  |
+     | -----  | -------------- |
+     | 0 |blank|
+     | 1 |club symbol|
+     | 2 |diamond symbol|
+     | 3 |spade symbol|
+     | 4 |heart symbol|
+     | 5 |'No Trump'|
+
+Note that this only effects what is displayed on the trump widget when clicked. Through the bidding system widgets, players could display information that is not available just by clicking on it.
+
 ### dealLimit
 **Optional**. Should be set to a whole number or null. This works in connection with the [Deal](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton) button. When set to a number, pressing the deal button will not deal any more cards to players that already have the number of cards set in the value. Other players will be dealt cards up to that number. For example, in Truco 3 cards are dealt to players that do not already have 3 cards.
 
