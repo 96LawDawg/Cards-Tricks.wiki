@@ -11,3 +11,7 @@ There is also a `playerAidDetail2` widget that does the same thing and others ca
 ### routines
 
 This basic widget is located off-screen to the right. This sort of widget is very common in VTT rooms as a centralized location to place routines that are `CALL`ed from multiple places. If you need a place to put a routine like that, this is it. Otherwise, routines should be located on the buttons that use them or in a routine on the specialized game type widgets.
+
+### suitDice
+
+This is a VTT dice widget that is hidden by default. When displayed using the `suitDice` property of `displayArray`, it appears in the top-right portion of the room. The dice is adaptive and can handle any number of faces (although anything more than 2 and less than 6 will display as a 4-sided dice; don't worry, they all have an equal chance of actually showing up). The images or text on the dice are set using the `deckDiceFaces` property on each deck.
