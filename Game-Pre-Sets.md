@@ -2,7 +2,7 @@ Various widgets (blue and white, maintained off-screen to the left) are used to 
 
 The properties are easy to configure and do not require much knowledge of VTT automation. Setting the properties will allow you to create the basic framework for a game that is loaded the same way every time a player selects that option from the pre-sets menu. If you want to add or modify existing automation, you will need to use one or more of the custom routines and the [VTT functions used in routines](https://github.com/ArnoldSmith86/virtualtabletop/wiki/Functions).
 
-There are a few unimportant properties on a few game widgets that are used only in that game. Those are not discussed in this wikil
+There are a few unimportant properties on some game pre-sets that are used only in that game. Those are not discussed in this wiki.
 
 # Default Properties
 
