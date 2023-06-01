@@ -25,12 +25,12 @@ There are a few unimportant properties on some game pre-sets that are used only 
 
      | Value  | Displayed  |
      | -----  | ---------- |
-     | 0 |blank|
-     | 1 |club symbol|
-     | 2 |diamond symbol|
-     | 3 |spade symbol|
-     | 4 |heart symbol|
-     | 5 |'No Trump'|
+     | 0      |blank|
+     | 1      |club symbol|
+     | 2      |diamond symbol|
+     | 3      |spade symbol|
+     | 4      |heart symbol|
+     | 5      |'No Trump'|
 
 Note that this only effects what is displayed on the trump widget when clicked. Through the bidding system widgets, players could display information that is not available just by clicking on it.
 
