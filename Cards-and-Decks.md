@@ -29,7 +29,7 @@ This should be included on all decks (see the `cardDefaults` from [_deck1_](#dec
 }
 ```
 
-Each of the examples listed in the properties below come from [_deck1_](#deck1).The following properties are only used by the bidding system widgets. If adding a new deck that will use the bidding system, add the following properties with the appropriate adjustments. If the new deck will not use the bidding system, the following properties do not have to be included on the deck.
+Each of the examples listed in the properties below come from [_deck1_](#deck1).The following properties are mainly used by the bidding system widgets and the trump indicator. If adding a new deck that will use the bidding system or the trump indicator, add the following properties with the appropriate adjustments. Do not modify existing properties on existing decks.
 
 ### deckDiceFaces
 This is an array that is used to populate the `suitDice` widget. The dice can be used to randomly pick a suit. This setting makes the dice images adapt to the active deck. Example from the standard deck:
