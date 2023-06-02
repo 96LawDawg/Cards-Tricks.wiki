@@ -1,4 +1,4 @@
-There are a few other important widgets maintained off-screen that you should be aware of. A couple of these relate to [Cards and Decks](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks) which you can read about there. The other widgets are described below:
+There are a few other important widgets that you should be aware of. A couple of these relate to [Cards and Decks](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks) which you can read about there. The other widgets are described below:
 
 ### playerAidDetail1
 
