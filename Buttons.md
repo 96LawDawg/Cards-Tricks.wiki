@@ -133,7 +133,7 @@ This button does the following:
 
 ### suitDice
 
-This is a VTT dice widget that is hidden by default. When displayed using the `suitDice` property of [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#deckdicefaces), it appears in the top-right portion of the room. The dice is adaptive and can handle any number of faces (although anything more than 2 and less than 6 will display as a 4-sided dice; don't worry, they all have an equal chance of actually showing up). The images or text on the dice are set using the [_deckDiceFaces_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#deckdicefaces) property on each deck.
+This is a VTT dice widget that is hidden by default. When displayed using the `suitDice` property of [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray), it appears in the top-right portion of the room. The dice is adaptive and can handle any number of faces (although anything more than 2 and less than 6 will display as a 4-sided dice; don't worry, they all have an equal chance of actually showing up). The images or text on the dice are set using the [_deckDiceFaces_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#deckdicefaces) property on each deck.
 
 ### takeButton
 _Take_
