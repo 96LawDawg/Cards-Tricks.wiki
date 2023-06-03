@@ -259,5 +259,6 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 ### transferExceptionsRoutine
 **Optional**. _Called by: [Transfer Score](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#transferscorebutton)_. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the Totals row minus the Card Points row for each player into the current round on the main scoreboard.
 
+
 ### turnRoutine
 **Optional**. _Called by: [Turn](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#turnbutton)_. No games currently use this. It is available as a possible expansion option.
