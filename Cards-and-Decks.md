@@ -52,6 +52,7 @@ This is an array that is used to populate the `suitDice` widget. The dice can be
     }
   ],
 ```
+These settings can be modified on a game pre-set widget by adding a property `0deckDiceFaces`, where `0` is the `deckType` for the deck being used.
 
 ### deckSuits
 This is an array that lists the 'names' of the suits. This is used to pass the `message` property to the activity log in the `bids` widget. Only a few games use this. Example from the standard deck:
@@ -64,6 +65,8 @@ This is an array that lists the 'names' of the suits. This is used to pass the `
     "hearts"
   ],
 ```
+These settings can be modified on a game pre-set widget by setting a property `0deckSuits`, where `0` is the `deckType` for the deck being used.
+
 ### deckSuitsColor
 This is an array that lists the colors to be used in `svgReplaces` to change from the default color in an SVG image. This is used in the bid system widgets and by the trump indicator. Note that this only works if the color being changed is called `currentColor` (as is the case with most default images that are VTT assets). Some decks (for example, Spanish and German) do not use this as their colors are specified in the SVG file and are not just black. Example from the standard deck:
 
@@ -77,6 +80,7 @@ This is an array that lists the colors to be used in `svgReplaces` to change fro
     ""
   ],
 ```
+These settings can be modified on a game pre-set widget by setting a property `0deckSuitsColor`, where `0` is the `deckType` for the deck being used. For example, the Skat game uses this to modify the standard deck (`"deckType": 0`).
 
 ### deckSuitsImage
 This is an array that lists the images that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. This is also used by the trump indicator. Example from the standard deck:
@@ -91,6 +95,7 @@ This is an array that lists the images that will be displayed in the bid system 
     ""
   ],
 ```
+These settings can be modified on a game pre-set widget by setting a property `0deckSuitsImage`, where `0` is the `deckType` for the deck being used. For example, the Skat game uses this to modify the standard deck (`"deckType": 0`).
 
 ### deckSuitsText
 This is an array that lists the text that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. This is also used by the trump indicator. Example from the standard deck:
@@ -105,6 +110,7 @@ This is an array that lists the text that will be displayed in the bid system wi
     "All\nTrump"
   ],
 ```
+These settings can be modified on a game pre-set widget by setting a property `0deckSuitsText`, where `0` is the `deckType` for the deck being used. For example, the Skat game uses this to modify the standard deck (`"deckType": 0`).
 
 ### deckSuitsUni
 This is an array that lists the Unicode that will be displayed in the activity log. There is not always a perfect Unicode that represents the symbol, but the Unicode is necessary in order to keep the activity log display short. List the Unicode in the same order from top left to bottom right used for the other suit bid system widgets. Example for the standard deck:
@@ -119,6 +125,7 @@ This is an array that lists the Unicode that will be displayed in the activity l
     "AT"
   ],
 ```
+These settings can be modified on a game pre-set widget by setting a property `0deckSuitsUni`, where `0` is the `deckType` for the deck being used. For example, the Skat game uses this to modify the standard deck (`"deckType": 0`).
 
 ### deckType
 This is a whole number that corresponds to the deck number as listed below. This is only used in the bid system.
