@@ -260,7 +260,7 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 **Optional**. _Called by: [Transfer Score](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#transferscorebutton)_. If the [_transferButtonReturn_](#transferButtonReturn) property is true, then this routine will be run in place of the normal button routine. If false, then this routine is run before the regular routine. For example, in Königrufen, this routine is used only to add a confirmation prompt. After that, the regular routine runs. The regular routine enters the value from the Totals row minus the Card Points row for each player into the current round on the main scoreboard.
 
 ### trumpRoutine
-**Optional**. _Called by: [Trump](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump)_. No games currently use this. It is available as a possible expansion option.
+**Optional**. _Called by: [Trump](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump)_. Unlike most other routines that are activated direclty by a button, this routine is activated by a `changeRoutine` on the trump indicator. That `changeRoutine` is activated either when a player clicks on the widget or when the suit bidding system is used. For example, in Skat, this sets the value of the base contract on the small temporary scoreboard.
 
 ### turnRoutine
 **Optional**. _Called by: [Turn](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#turnbutton)_. No games currently use this. It is available as a possible expansion option.
