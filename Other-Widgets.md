@@ -1,8 +1,5 @@
 There are a few other important widgets maintained off screen that you should be aware of. A couple of these relate to [Cards and Decks](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks) which you can read about there. The other widgets are described below:
 
-### deckSuitsSettings
-This widget contains [several default deck settings](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#important-deck-properties) used in populating the bidding system widgets and the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump). Any new deck should add similar settings on to this widget. This widget also contains the routine that is called when the deck type changes that forces the deck suit properties to change.
-
 ### playerAidDetail1
 
 This seat widget is located off-screen to the right. For [player aids](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#playeraidbutton) that use a scoreboard type widget to create tabular information, one or more seats are needed to interact with scoreboards. The `playerAidDetail1` widget is not intended to be used by players. Other routines in the room that relay on seats specifically list seats 1 - 8 and do not list `playerAidDetail1`. Otherwise, `playerAidDetail1` would be included in turns, dealing cards, and scoreboard operations. Instead, this seat, is controlled through routines and not by a player sitting there.
