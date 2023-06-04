@@ -21,7 +21,7 @@ This button is intended to be used after a game is over if players want to start
 
 1. Erases all existing score values on all seats and scoreboards.
 2. Sets the trick count display (below [Recall & Shuffle](#recallbutton) button) to 0.
-3. Resets all bid information, the trump indicator, the declarer indicator, the variable team widgets, and the turn indicator.
+3. Resets all bid information, the [trump indicator](#trump), the declarer indicator, the variable team widgets, and the turn indicator.
 4. Deletes all items taken from the [Items](#itemsbutton) tray.
 5. If the game has a default pre-set [trump](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps), that is set.
 
@@ -64,7 +64,7 @@ _Deal_
 This button `MOVE`s cards from `deckHolder` to each seat. For any players that have already pressed the [Sort](#sortButton) button and selected a preference, then the cards will also be sorted for those players. Various aspects of the button are highly customizable on the game type widgets. Options include:
 
 1. Selecting the number of cards to be dealt to each player using the `cardCount` property of the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
-2. Setting the trump indicator to a pre-defined suit using the [_trumps_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps) property.
+2. Setting the [trump indicator](#trump) to a pre-defined suit using the [_trumps_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps) property.
 3. Dealing to a dummy hand using the `dummyHand` property in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
 4. Adding other customized behavior with a [_dealRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#dealroutine).
 
@@ -78,7 +78,7 @@ _Message_
 
 This button is only displayed if [_messageArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#messagearray) is set on the game widget. When pressed, it opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_messageArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#messagearray) object. Either the full message, or simply a comment that the player has entered a message, appears is the activity log as set by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object on the game widget.
 
-Some elements of the Card Games room are not easily changed. For example, a basic premise of the room is that the standard 4 suits of the French-suited deck will be used when bidding. So the bid menu buttons use those symbols. If your game requires bidding with different suits, then this button and the `messageArray` settings are how you could incorporate that. You can, however, have the trump indicator reflect the suits you are using by changing the [_trumpFaces_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpfaces) on the game type widget.
+Some elements of the Card Games room are not easily changed. For example, a basic premise of the room is that the standard 4 suits of the French-suited deck will be used when bidding. So the bid menu buttons use those symbols. If your game requires bidding with different suits, then this button and the `messageArray` settings are how you could incorporate that. You can, however, have the [trump indicator](#trump) reflect the suits you are using by changing the [_trumpFaces_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpfaces) on the game type widget.
 
 ### playerAidButton
 _Show/Hide Player Aid_
@@ -97,7 +97,7 @@ _Recall & Shuffle_
 This button recalls and shuffles all cards that are part of the game being played. It also cleans up the room to prepare for the next round by taking a number of additional actions:
 
 1. Sets the trick count display (below `Recall & Shuffle` button) to 0.
-2. Resets all bid information, the trump indicator, the declarer indicator, the variable team widgets, and the turn indicator.
+2. Resets all bid information, the [trump indicator](#trump), the declarer indicator, the variable team widgets, and the turn indicator.
 3. Erases the activity log.
 4. Sets the `currentRound` property on the main scoreboard to the next value (if appropriate for the game) and also resets the `currentRound` property of the temporary scoreboard to 0.
 5. Erases any cloned cards being displayed as a result of pressing the `Show Hand` button.
@@ -108,7 +108,7 @@ _Add Card Points_
 This button calculates points on captured cards and enters them into the Card Points line of the temporary (small) scoreboard. Debugging this routine can be quite complicated because of the way it is structured. The button works using the following ideas:
 
 1. The [_scoreSystem_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#scoresystem) object on the game widget and the `order` property on each `cardType` are the foundational elements to calculating the score. Although most score systems use 14 values (0 to start and 13 values for the 13 cards in each of the standard suits), the routine first looks at what the longest array in the `scoreSystem` object is and uses that to set up multiple `loopRoutine`s.
-2. The button prompts the user to make sure cards are in the right place and, if appropriate, the trump indicator widget is properly set using the [_trumpIndicator_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpindicator) property.
+2. The button prompts the user to make sure cards are in the right place and, if appropriate, the [trump indicator](#trump) widget is properly set using the [_trumpIndicator_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumpindicator) property.
 3. Using the values in `scoreSystem`, a `loopRoutine` for each of the 8 seats creates a collection of all cards currently in the `holder`, `backHolder`, and `capturedHolder` related to that seat (unless [_doNotCount_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#donotcount) is set to exclude one of the holders). The cards are sorted into one of 4 possible collections representing `allCards`, `trumpCards`, `noTrumpCards`, and `otherCards`.
 4. For each of the 4 possible collections, a `loopRoutine` iterates over every value in the `scoreSystem` for that type of collection/card.
 5. Then, for each card in the collection, it is compared to the `scoreSystem` value. If it matches, the `points` variable is increased by the `order` value specified on the `cardType`. In this way, the `points` variable is incremented by the value of one card at a time for every seat.
