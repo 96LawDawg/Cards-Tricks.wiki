@@ -32,7 +32,7 @@ This should be included on all decks (see the `cardDefaults` from [_deck1_](#dec
 }
 ```
 
-Each of the examples listed in the properties below come from [_deck1_](#deck1).The following properties are mainly used by the bidding system widgets and the trump indicator. If adding a new deck that will use the bidding system or the trump indicator, add the following properties with the appropriate adjustments. Do not modify existing properties on existing decks.
+Each of the examples listed in the properties below come from [_deck1_](#deck1).The following properties are mainly used by the bidding system widgets and the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump). If adding a new deck that will use the bidding system or the trump indicator, add the following properties with the appropriate adjustments. Do not modify existing properties on existing decks.
 
 ### deckDiceFaces
 This is an array that is used to populate the `suitDice` widget. The dice can be used to randomly pick a suit. This setting makes the dice images adapt to the active deck. Example from the standard deck:
@@ -71,7 +71,7 @@ This is an array that lists the 'names' of the suits. This is used to pass the `
 These settings can be modified on a game pre-set widget by setting a property `0deckSuits`, where `0` is the `deckType` for the deck being used.
 
 ### deckSuitsColor
-This is an array that lists the colors to be used in `svgReplaces` to change from the default color in an SVG image. This is used in the bid system widgets and by the trump indicator. Note that this only works if the color being changed is called `currentColor` (as is the case with most default images that are VTT assets). Some decks (for example, Spanish and German) do not use this as their colors are specified in the SVG file and are not just black. Example from the standard deck:
+This is an array that lists the colors to be used in `svgReplaces` to change from the default color in an SVG image. This is used in the bid system widgets and by the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump). Note that this only works if the color being changed is called `currentColor` (as is the case with most default images that are VTT assets). Some decks (for example, Spanish and German) do not use this as their colors are specified in the SVG file and are not just black. Example from the standard deck:
 
 ```
   "deckSuitsColor": [
@@ -86,7 +86,7 @@ This is an array that lists the colors to be used in `svgReplaces` to change fro
 These settings can be modified on a game pre-set widget by setting a property `0deckSuitsColor`, where `0` is the `deckType` for the deck being used. For example, the Skat game uses this to modify the standard deck (`"deckType": 0`).
 
 ### deckSuitsImage
-This is an array that lists the images that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. This is also used by the trump indicator. Example from the standard deck:
+This is an array that lists the images that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. This is also used by the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump). Example from the standard deck:
 
 ```
   "deckSuitsImage": [
@@ -101,7 +101,7 @@ This is an array that lists the images that will be displayed in the bid system 
 These settings can be modified on a game pre-set widget by setting a property `0deckSuitsImage`, where `0` is the `deckType` for the deck being used. For example, the Skat game uses this to modify the standard deck (`"deckType": 0`).
 
 ### deckSuitsText
-This is an array that lists the text that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. This is also used by the trump indicator. Example from the standard deck:
+This is an array that lists the text that will be displayed in the bid system widgets in order from top left to bottom right in the suit portion of the bid system. This is also used by the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump). Example from the standard deck:
 
 ```
   "deckSuitsText": [
