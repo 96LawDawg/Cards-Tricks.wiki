@@ -2,6 +2,9 @@ A couple of widgets maintained off-screen are key to properly implementing the c
 
 # Miscellaneous Widgets
 
+### deckSuitsSettings
+This widget contains [several deck settings](#important-deck-properties) (with names starting `deckDice...` and `deckSuit...`) used in populating the bidding system widgets and the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump). These are the default settings applied unless there is a similarly named property on a game pre-set widget. Any new deck should add similar settings on to this widget. This widget also contains the routine that is called when the deck type changes that forces the deck suit properties to change.
+
 ### deckOptions
 
 This basic widget is located off-screen to the right. If you add a new deck to the room, you need to update the `decksArray` object on this widget with the name of the deck. This works in conjunction with the `deckType` property of the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object. Whether a player uses the [_Decks & Players_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#settingsdecks) button to choose a deck or uses the [_Game_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) button to select a pre-set, this object is what is referenced to set the active deck. 
