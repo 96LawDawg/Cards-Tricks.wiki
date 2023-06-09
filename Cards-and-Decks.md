@@ -170,10 +170,20 @@ This is a 40-card deck with 4 suits (acorns, bells, leaves, hearts) numbered fro
 
 This is a 48-card deck with 4 suits (clubs, coins, cups, and swords) numbered from 1-12. The corner indices are made in the same way as [_deck1_](#deck1). The layout of the suits on each card is defined in a unique SVG just for that card. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
 
+### swissDeck
+[_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 6
+
+This is a 32-card deck with 4 suits (acorns, bells, roses, and shields) numbered from 6-9, banner, under, ober, king, ace. The corner indices are made in the same way as [_deck1_](#deck1). The layout of the suits on each card is defined in a unique SVG just for that card. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
+
 ### tarokyDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 2
 
-This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are clubs, spades, hearts, and diamonds. Each suit consists of 4 face cards. The black suits also have cards 7-10 and the red suits also have cards 1-4. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. These particular tarot card images were chosen due to their availability under copyright. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
+This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are clubs, spades, hearts, and diamonds. Each suit consists of 4 face cards. The black suits also have cards 7-10 and the red suits also have cards 1-4. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
+
+### tarotDeck
+[_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 7
+
+This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are the standard suits and cards (Ace, Two, etc. to King) of the standard deck. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
 
 ### jokers
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): N/A
