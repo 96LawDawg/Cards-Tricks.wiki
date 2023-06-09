@@ -230,6 +230,12 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 ### dealRoutine
 **Optional**. _Called by: [Deal](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton)_. This routine is called at the end of the dealing process. For example, in State, this does the entire deal over again so that players get the starting cards they are supposed to have instead of random cards. 
 
+### playerSitRoutine
+**Optional**. _Called by: clicking a seat widget_. This routine is called when a player is sitting down at a seat. For example, in Agony Aunt, this routine adds color and other properties to the tokens added near the seats. 
+
+### playerLeaveRoutine
+**Optional**. _Called by: clicking a seat widget_. This routine is called when a player gets up from a seat. No games currently use this. It is available as a possible expansion option. 
+
 ### preSetExceptionsRoutine
 **Optional**. _Called by: [Game](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the `preSetExceptionsRoutine` located there.
 
