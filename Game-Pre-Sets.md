@@ -233,6 +233,9 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 ### preSetExceptionsRoutine
 **Optional**. _Called by: [Game](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. For example, in both Coiffeur Jass games, this is used to modify the scoreboard displays. If you create a new game widget that uses this, be sure to counter-act the effect to restore things to normal in the "Default" widget under the `preSetExceptionsRoutine` located there.
 
+### postSetExceptionsRoutine
+**Optional**. _Called by: [Game](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#presetsbutton) (when a player chooses a game pre-set)_. This is a quirky ad-hoc routine used to set a few things that it is not possible to do using other properties. This is substantially the same as the [preSetExceptionsRoutine](#preSetExceptionsRountine) except that it is called as the very last step in the setup. For example, in Agony Aunt, this is used to move the tokens to the holders by the seats. Currently, these settings do not have to be counteracted on the default widget like with `preSetExceptionsRoutine`.
+
 ### recallRoutine
 **Optional**. _Called by: [Recall & Shuffle](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#recallbutton)_. No games currently use this. It is available as a possible expansion option.
 
