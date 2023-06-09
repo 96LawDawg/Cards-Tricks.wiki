@@ -35,7 +35,7 @@ This button is used to change a variety of visual aspects of the game. When the 
 ### settingsDecks
 _Decks & Players_
 
-This button is used to change a variety of game elements and mechanics. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray). In addition to those `changeRoutine`s, clicking the button also displays the [Message](#messageButton) button, if appropriate.
+This button is used to change a variety of game elements and mechanics. When the button is clicked, it shows the player a drop-down menu of available actions. If any settings are changed, a `changeRoutine` for those settings are immediately activated when the player confirms their choices. The details of what each setting does are described in [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray).
 
 ### versionButton
 _Version_
