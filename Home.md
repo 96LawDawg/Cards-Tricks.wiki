@@ -15,9 +15,15 @@ Adding a new game pre-set consists of the following basic steps:
 ```
   "var gameID = 'gameID' + ${PROPERTY preSet OF preSetsButton}",
   {
-    "func": "CALL",
-    "widget": "${gameID}",
-    "routine": "customNameRoutine"
+    "func": "IF",
+    "condition": "${PROPERTY customNameRoutine OF $gameID}",
+    "thenRoutine": [
+      {
+        "func": "CALL",
+        "widget": "${gameID}",
+        "routine": "customNameRoutine"
+      }
+    ]
   }
 ```
 
