@@ -1,9 +1,9 @@
-A couple of widgets maintained off-screen are key to properly implementing the cards and decks used in the Card Games room. There are also a couple of other off-screen widgets in the same area unrelated to cards and they are described in [Other Widgets](https://github.com/96LawDawg/Cards-Tricks/wiki/Other-Widgets).
+A few widgets maintained off-screen are key to properly implementing the cards and decks used in the Card Games room. There are also a couple of other off-screen widgets in the same area unrelated to cards and they are described in [Other Widgets](https://github.com/96LawDawg/Cards-Tricks/wiki/Other-Widgets).
 
 # Miscellaneous Widgets
 
 ### deckSuitsSettings
-This widget contains [several deck settings](#important-deck-properties) (with names starting `deckDice...` and `deckSuit...`) used in populating the bidding system widgets and the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump). These are the default settings applied unless there is a similarly named property on a game pre-set widget. Any new deck should add similar settings on to this widget. This widget also contains the routine that is called when the deck type changes that forces the deck suit properties to change.
+This basic widget is located off-screen to the right. It contains [several deck settings](#important-deck-properties) (with names starting `deckDice...` and `deckSuit...`) used in populating the bidding system widgets and the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump). These are the default settings applied unless there is a similarly named property on a game pre-set widget. Any new deck should add similar settings on to this widget. This widget also contains the routine that is called when the deck type changes that forces the deck suit properties to change.
 
 ### deckOptions
 
