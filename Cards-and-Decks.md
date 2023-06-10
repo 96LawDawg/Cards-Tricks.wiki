@@ -11,7 +11,7 @@ This basic widget is located off-screen to the right. If you add a new deck to t
 
 ### offHolder
 
-This holder is located off-screen to the right. It is the parent for all deck widgets in the room and also holds all cards not being used in the current game. The unused cards remain unchanged during play, including when the [_Recall and Shuffle_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#recallbutton) button is used because recalling and shuffling cards is one of the most computationally time consuming events that takes place in a VTT room.
+This holder is located off-screen to the right. It is the parent for all deck widgets in the room and also holds all cards not being used in the current game. The unused cards remain unchanged during play, including when the [_Recall and Shuffle_](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#recallbutton) button is used because recalling and shuffling cards is one of the most computationally time consuming events that takes place in a VTT room. The only time this holder actually uses the `RECALL` function of VTT is when the [Reset]() button is pressed.
 
 # Decks
 
