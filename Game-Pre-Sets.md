@@ -18,16 +18,15 @@ There are a few unimportant properties on some game pre-sets that are used only 
 **Optional**. Works in connection with the `variableScore` property of the [_settingsDecksArray_](#settingsdecksarray) object. In games with variable partnerships, setting this to true will cause the team identifier (the small black, white, and red square near the seat) to automatically switch to the next letter for the first player to play a trick. This is only appropriate when the declarer or bid winner is always the first to play a card.
 
 ### capturedArray
-**Optional**. For games that require certain cards to be displayed face-up after they are taken in tricks, this object can be used to automatically move those cards to the small display at each seat showing captured cards. This happens as soon as the [Take](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton) button is pressed. Works in connection with the `capturedHolder` property of the [_settingsArray_](#settingsArray) object. The object consists of 3 arrays. The first array should either be blank or have a single entry `"all"`. If set to `"all"`, the second and third arrays are ignored. If the first array is not `"all"`, then the cards and suits specified in the second and third arrays will be moved to the captured cards display. The second array is used to list individual cards by their `cardType`. For example, "C 01" is the ace of clubs and "H 3Q" is the queen of hearts. Finally, entire suits can be specified in the third array using the values of 1 for clubs, 2 for diamonds, 3 for spades, and 4 for hearts. The second and third arrays can be used at the same time and all cards meeting either condition would be displayed.
+**Optional**. For games that require certain cards to be displayed face-up after they are taken in tricks, this object can be used to automatically move those cards to the small display at each seat showing captured cards. This happens as soon as the [Take](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#takebutton) button is pressed. Works in connection with the `capturedHolder` property of the [_settingsArray_](#settingsArray) object. The object consists of 3 arrays. The first array should either be blank or have a single entry `"all"`. If set to `"all"`, the second and third arrays are ignored. If the first array is not `"all"`, then the cards and suits specified in the second and third arrays will be moved to the captured cards display. The second array is used to list individual cards by their `cardType`. For example, "C 01" is the ace of clubs and "H 3Q" is the queen of hearts. Finally, entire suits can be specified in the third array using the values in the table below. The second and third arrays can be used at the same time and all cards meeting either condition would be displayed.
 
-| Value  | Default | Crow           | German | Spanish | Swiss |
-| -----  | ------- | ----           | ------ | ------- | ----- |
-| 1      |clubs    | red/hearts     | b | c | d |
-| 2      |diamonds | orange/circles | b | c | d |
-| 3      |spades   | green/squares  | b | c | d |
-| 4      |hearts   | yellow/hexagons| b | c | d |
-| 5      |         | black/triangles| b | c | d |
-
+| Value  | Default | Crow           | German | Spanish | Swiss   |
+| -----  | ------- | ----           | ------ | ------- | -----   |
+| 1      |clubs    | red/hearts     | acorns | clubs   | acorns  |
+| 2      |diamonds | orange/circles | bells  | coins   | bells   |
+| 3      |spades   | green/squares  | leaves | cups    | roses   |
+| 4      |hearts   | yellow/hexagons| hearts | swords  | shields |
+| 5      |         | black/triangles|        |         |         |
 
 
 ### customFaceCount
