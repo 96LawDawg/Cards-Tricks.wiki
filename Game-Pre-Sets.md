@@ -243,7 +243,7 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 **Optional**. _Called by: N/A (when card enters `holder1`, `holder2`, etc.)_. This routine is called when a card is played into the holder near a player's seat. For example, in Auctions, this sets a property on the pre-set widget when the ally card is played.
 
 ### playLeaveRoutine
-**Optional**. _Called by: N/A (when card enters `holder1`, `holder2`, etc.)_. This routine is called when a card leaves the holder near a player's seat.
+**Optional**. _Called by: N/A (when card enters `holder1`, `holder2`, etc.)_. This routine is called when a card leaves the holder near a player's seat. No games currently use this. It is available as a possible expansion option.
 
 ### playerSitRoutine
 **Optional**. _Called by: clicking a seat widget_. This routine is called when a player is sitting down at a seat. For example, in Agony Aunt, this routine adds color and other properties to the tokens added near the seats. 
@@ -289,3 +289,6 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 
 ### turnRoutine
 **Optional**. _Called by: [Turn](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#turnbutton)_. No games currently use this. It is available as a possible expansion option.
+
+### variablePartnerExceptionsRoutine
+**Optional**. _Called by: [Add Card Points](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#scorebutton)_. This routine is called during the calculation of variable partner team scores. To manipulate the value that will ultimately be placed in each player's Card Points entry on the temporary scoreboard, start with the variable `${result}`. Then perform whatever calculations are necessary and store the final value in the variable `${result}`. That gets passed back to the main routine to be entered into the players' Card Points line. For example, in Auctions, this routine is used divide the ally team's points in half.
