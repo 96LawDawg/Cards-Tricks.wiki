@@ -237,7 +237,13 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 **Optional**. _Called by: [Bid](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton)_. This routine is called when a player presses the green `Bid` button on the bid widget menu. For example, in Spades, this calculates the combined team bid and enters it on the trick taking scoreboard.
 
 ### dealRoutine
-**Optional**. _Called by: [Deal](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton)_. This routine is called at the end of the dealing process. For example, in State, this does the entire deal over again so that players get the starting cards they are supposed to have instead of random cards. 
+**Optional**. _Called by: [Deal](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton)_. This routine is called at the end of the dealing process. For example, in State, this does the entire deal over again so that players get the starting cards they are supposed to have instead of random cards.
+
+### playEnterRoutine
+**Optional**. _Called by: N/A (when card enters `holder1`, `holder2`, etc.)_. This routine is called when a card is played into the holder near a player's seat. For example, in Auctions, this sets a property on the pre-set widget when the ally card is played.
+
+### playLeaveRoutine
+**Optional**. _Called by: N/A (when card enters `holder1`, `holder2`, etc.)_. This routine is called when a card leaves the holder near a player's seat.
 
 ### playerSitRoutine
 **Optional**. _Called by: clicking a seat widget_. This routine is called when a player is sitting down at a seat. For example, in Agony Aunt, this routine adds color and other properties to the tokens added near the seats. 
