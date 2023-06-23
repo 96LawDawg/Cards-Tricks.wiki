@@ -227,11 +227,17 @@ Here is an example with an explanation from the Jass games:
 
 These routines activate when `CALL`ed by another routine in the room. The routines are the key to automating many features of the room. However, a pre-set can be designed simply by modifying properties and not adding custom routines. Doing that is much simpler and requires less understanding of VTT coding, but limits that amount of automation available. When debugging the room, you will get an error notification if the main routine calls one of these routines and it does not exist. That is not a problem; that is just how VTT indicates there was no routine being called.
 
+### capturedEnterRoutine
+**Optional**. _Called by: N/A (when card enters `captureHolder1`, `captureHolder2`, etc.)_. This routine is called when a card enters the capturedHolder for each seat. For example, in Auctions, this moves the 2x card to the far right.
+
+### capturedLeaveRoutine
+**Optional**. _Called by: N/A (when card leaves `captureHolder1`, `captureHolder2`, etc.)_. This routine is called when a card leaves the capturedHolder for each seat. No games currently use this. It is available as a possible expansion option.
+
 ### centerEnterRoutine
 **Optional**. _Called by: N/A (when card enters `centerHolder`)_. This routine is called when a card is played into the common center holder. For example, in State, this calculates the total points currently played into the holder.
 
 ### centerLeaveRoutine
-**Optional**. _Called by: N/A (when card enters `centerHolder`)_. This routine is called when a card leaves the common center holder. For example, in State, this calculates the total points currently played into the holder. However, since this is identical to what happens in State when a card enters, this does not duplicate the code and just simply calls the other routine.
+**Optional**. _Called by: N/A (when card leaves `centerHolder`)_. This routine is called when a card leaves the common center holder. For example, in State, this calculates the total points currently played into the holder. However, since this is identical to what happens in State when a card enters, this does not duplicate the code and just simply calls the other routine.
 
 ### bidRoutine
 **Optional**. _Called by: [Bid](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton)_. This routine is called when a player presses the green `Bid` button on the bid widget menu. For example, in Spades, this calculates the combined team bid and enters it on the trick taking scoreboard.
@@ -243,7 +249,7 @@ These routines activate when `CALL`ed by another routine in the room. The routin
 **Optional**. _Called by: N/A (when card enters `holder1`, `holder2`, etc.)_. This routine is called when a card is played into the holder near a player's seat. For example, in Auctions, this sets a property on the pre-set widget when the ally card is played.
 
 ### playLeaveRoutine
-**Optional**. _Called by: N/A (when card enters `holder1`, `holder2`, etc.)_. This routine is called when a card leaves the holder near a player's seat. No games currently use this. It is available as a possible expansion option.
+**Optional**. _Called by: N/A (when card leaves `holder1`, `holder2`, etc.)_. This routine is called when a card leaves the holder near a player's seat. No games currently use this. It is available as a possible expansion option.
 
 ### playerSitRoutine
 **Optional**. _Called by: clicking a seat widget_. This routine is called when a player is sitting down at a seat. For example, in Agony Aunt, this routine adds color and other properties to the tokens added near the seats. 
