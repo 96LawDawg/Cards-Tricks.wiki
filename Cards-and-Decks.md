@@ -178,12 +178,12 @@ This is a 32-card deck with 4 suits (acorns, bells, roses, and shields) numbered
 ### tarokyDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 2
 
-This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are clubs, spades, hearts, and diamonds. Each suit consists of 4 face cards. The black suits also have cards 7-10 and the red suits also have cards 1-4. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
+This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are clubs, spades, hearts, and diamonds. Each suit consists of 4 face cards. The black suits also have cards 7-10 and the red suits also have cards 1-4. This deck should be limited for use in Tarot games that count in groups of 3 like Konigrufen and Czech Taroky. Note the special `order` property values on the cards for the trumps when calculating point values. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
 
 ### tarotDeck
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): 7
 
-This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are the standard suits and cards (Ace, Two, etc. to King) of the standard deck. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
+This is a deck of Tarot cards with 4 suits plus 22 cards in a tarot suit. The suits are the standard suits and cards (Ace, Two, etc. to King) of the standard deck. This deck is suitable for any game that uses Tarot cards. Note the special `order` property values on the cards for the trumps when calculating point values. Like `deck1`, the cards are made using CSS and VTT assets shapes. The face card images, except for the "Cavalier", are also VTT assets. The Cavalier was made for this deck. It uses `inheritFrom` to copy the `cardDefaults` from [_deck1_](#deck1).
 
 ### jokers
 [_deckType_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray): N/A
