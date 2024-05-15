@@ -94,7 +94,8 @@ This button `MOVE`s cards from `deckHolder` to each seat. For any players that h
 1. Selecting the number of cards to be dealt to each player using the `cardCount` property of the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
 2. Setting the [trump indicator](#trump) to a pre-defined suit using the [_trumps_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps) property.
 3. Dealing to a dummy hand using the `dummyHand` property in the [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) object.
-4. Adding other customized behavior with a [_dealRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#dealroutine).
+4. Dealing cards in defined group sizes. When dealing randomly shuffled cards, dealing this way will not matter. This can be helpful in keeping groups of runs or suits together for some games when used in conjunction with customized shuffling. To set the group size, set the "dealCount" property on the game widget to either a scalar number like 5 or an array like [4,5,4]. For the scalar value, cards are dealt in the amount specified to each seat in turn. For the array value, cards will be dealt in groups of each size in turn. For example, each player gets 4 cards, then 5, then 4.
+5. Adding other customized behavior with a [_dealRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#dealroutine).
 
 ### itemsButton
 _Items_
