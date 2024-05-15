@@ -149,6 +149,11 @@ _Score_
 
 This button calculates scores using whatever special formula is in place for the preset. It is an alternative to and replaces the [Add Points Button](#scorebutton) button.
 
+### scoreMultiplier
+_Score x 1_
+
+This button is used to indicate when scores should be increased. It is shown when the "scoreMultiplier" property of [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) is set to 1. Clicking the white part of the button doubles the indicated value for each click. Clicking the red minus or green plus values subtract or add one to the indicated value for each click. The button itself plays no role in scoring. The game widget score routine must use the value in the "multiple" property stored on the widget for any calculations. 
+
 ### sortButton
 _Sort_
 
