@@ -25,6 +25,9 @@ There are a few unimportant properties on some game pre-sets that are used only 
 | 4      |hearts   | yellow/hexagons| hearts | swords  | shields | hearts   |
 | 5      |         | black/triangles|        |         |         | trumps   |
 
+### chooseValue
+**Optional**. Works with the [Bid](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#bidbutton) button. For example, in Cross Purposes, this is used to create a different bid menu.
+
 ### contractArray
 **Optional**. Works with the [contractButton](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#contractbutton). The object should look like the following example from Color Whist:
 
