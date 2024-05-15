@@ -11,6 +11,7 @@ The Game button allows players to choose from a group of games with options alre
 2. Once selected, the `preSetRoutine` is called to configure many of the settings for the game.
    * First, the routine loops through all of the default settings in the "Default" game widget to set a new empty baseline. This includes the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray), [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray), and [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) objects.
    * Then, the routine loops those same arrays on the selected game widget to set up the new properties.
+   * Next, the cards are created from a clone template. Each time the preset is changed, all cards are deleted and new cards based on the settings in the preset are cloned.
    * The called routine then calls another routine used to refine a few specific settings that do not easily fall within other groupings. Each game widget can have a [_preSetExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#presetexceptionsroutine) on it to make those small tweaks. But whenever that is added, the "Default" game widget needs code to reverse those changes in its `preSetExceptionsRoutine` routine. Games can also have a [_postSetExceptionsRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#postsetexceptionsroutine) that is called as the very last group of functions when setting up the pre-set game.
 3. Finally, the main button routine then does quite a few other things appropriate for switching between games but that are not particularly important for understanding how to add a new game.
 
@@ -24,8 +25,6 @@ This button is intended to be used after a game is over if players want to start
 3. Resets all bid information, the [trump indicator](#trump), the declarer indicator, the variable team widgets, and the turn indicator.
 4. Deletes all items taken from the [Items](#itemsbutton) tray.
 5. If the game has a default pre-set [trump](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#trumps), that is set.
-
-The button also has some code on it used to minimize the changes reported on GitHub between different versions. These changes set the name of the piles used in the two deck holders to `pile` and `pile2` and set all `z` values to null. When doing game development, be sure this is the last button you press before saving.
 
 ### settings
 _Visuals & Other_
@@ -57,6 +56,35 @@ This button alternately opens and closes a small menu with several additional bu
 _Bid_
 
 This button appears when a player presses one of the white square bid widgets. It is a child of the `chooseValue` widget which holds all of the bid menu buttons. Note that `chooseValue` and its entire system of buttons are actually cloned when a player presses a bid widget so that no players ever actually directly interact with `bidButton`. When pressed, this button erases the clones so that the bid menu system is closed. If public bidding is enabled (`showPublicBid` property of the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray)), this shows the suit and the value of the bid on the Activity Log and otherwise just notes that the player bid in the Activity Log.
+
+### contractButton
+_Contract Type_
+
+This button is used in games when a particular type of contract or scoring option can be set by the players. This was created after the Message button concept and should be used in new games in place of the Message button in many instances. It appears when [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) has "contractType" set to true. When clicked, the button displays a series of buttons below it. Those buttons are configured using a "contractArray" object on the game widget. The object should look like the following example from Color Whist:
+
+```
+ "contractArray": {
+    "1": [
+      "Together 8",
+      "#e3f0d6",
+      "Yes: 7 (+3)\\a All: 30\\a No: -10 (-3)"
+    ],
+    "2": [
+      "Together 9",
+      "#e3f0d6",
+      "Yes: 10 (+3)\\a All: 30\\a No: -13 (-3)"
+    ],
+    "3": [
+      "Solo 6",
+      "#fcf2c7",
+      "Yes: 12,15,18\\a No Dec: -15 (-3)\\a No Opp : 10 (+2)"
+    ]
+  }
+```
+
+The "1", "2", "3", field can be any alphanumeric value. It gets written onto the "contractType" widget as the property "auctionType" that can be used on the game widget to handle whatever is needed for that type of contract or bid. The array within each field first contains the text that will appear on the button (e.g., "Together 8"). The next value is the background color of the button. The last value is text that will appear to the right of the button when the player hovers over it.
+
+When one of the contract buttons is pressed, it sets the text and background color on the "contractType" widget to what was selected. The border on the "contractType" widget changes to reflect the color of the player pressing the button.
 
 ### dealButton
 _Deal_
