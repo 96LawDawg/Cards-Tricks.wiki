@@ -106,6 +106,13 @@ _Message_
 
 This button is only displayed if [_messageArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#messagearray) is set on the game widget. When pressed, it opens an input box with a drop-down menu. The player can select an item from the menu and have it appear in the activity log. The options that appear in the message log are set on each game widget in the [_messageArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#messagearray) object. Either the full message, or simply a comment that the player has entered a message, appears is the activity log as set by the `showBidHistory` setting under the [_settingsArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsarray) object on the game widget.
 
+### passCardsButton
+_Pass Cards_
+
+This button is used to when all players pass cards to other players. It is shown when the "passCardsButton" property of [_displayArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#displayarray) is set to 1. Below the button is a black and white widget "passCountButton". That is used to set the number of cards being passed. The pass direction is indicated by the symbol on the "passIndicator" button, which is optionally displayed by setting the "passIndicator" property of the displayArray to 1. It is a white and black widget above the "passCardsButton." By default, the passIndicator button makes cards pass clockwise. If the game mechanics do not require this to be changed during the game, it can be set by the designer to any of its possible values and not have the button appear. Possible values include: clockwise, counter-clockwise, across, or do not pass. If the "passIndicator" button is displayed, players can click on it to cycle through the options. If the no not pass option is selected, then the "passCardsButton" will not work. The pass across option only works in 4 player games.
+
+Once the number of cards and direction of passing is set, each player should press the "passCardsButton." This opens an input/choose menu for that player. Players click on the cards to be passed and press the green "Pass these cards" button. The cards to be passed will be moved to the table in the holder by the player's seat that is behind the normal holder. The cards will remain there until the last player has chosen cards to pass. Then, all cards are automatically moved to the hand of the appropriate player.
+
 ### playerAidButton
 _Show/Hide Player Aid_
 
