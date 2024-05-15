@@ -60,31 +60,7 @@ This button appears when a player presses one of the white square bid widgets. I
 ### contractButton
 _Contract Type_
 
-This button is used in games when a particular type of contract or scoring option can be set by the players. This was created after the Message button concept and should be used in new games in place of the Message button in many instances. It appears when [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) has "contractType" set to true. When clicked, the button displays a series of buttons below it. Those buttons are configured using a "contractArray" object on the game widget. The object should look like the following example from Color Whist:
-
-```
- "contractArray": {
-    "1": [
-      "Together 8",
-      "#e3f0d6",
-      "Yes: 7 (+3)\\a All: 30\\a No: -10 (-3)"
-    ],
-    "2": [
-      "Together 9",
-      "#e3f0d6",
-      "Yes: 10 (+3)\\a All: 30\\a No: -13 (-3)"
-    ],
-    "3": [
-      "Solo 6",
-      "#fcf2c7",
-      "Yes: 12,15,18\\a No Dec: -15 (-3)\\a No Opp : 10 (+2)"
-    ]
-  }
-```
-
-The "1", "2", "3", field can be any alphanumeric value. It gets written onto the "contractType" widget as the property "auctionType" that can be used on the game widget to handle whatever is needed for that type of contract or bid. The array within each field first contains the text that will appear on the button (e.g., "Together 8"). The next value is the background color of the button. The last value is text that will appear to the right of the button when the player hovers over it.
-
-When one of the contract buttons is pressed, it sets the text and background color on the "contractType" widget to what was selected. The border on the "contractType" widget changes to reflect the color of the player pressing the button.
+This button is used in games when a particular type of contract or scoring option can be set by the players. This was created after the Message button concept and should be used in new games in place of the Message button in many instances. It appears when [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) has "contractType" set to true. When clicked, the button displays a series of buttons below it. Those buttons are configured using the [contractArray](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#contractarray) property.
 
 ### dealButton
 _Deal_
