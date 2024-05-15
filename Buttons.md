@@ -173,10 +173,19 @@ This button does the following:
 3. Sets the turn to the player that pressed the button to lead the next trick.
 4. Allows for a call to [_takeRoutine_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#takeroutine) to take any special actions based on the game widget.
 
-### TakeSpecialButton
+### takeSpecialButton
 _Take (special)_
 
 This button calculates moves cards and calculates tricks using whatever special formula is in place for the preset. It is an alternative to and replaces the [Take](#takebutton) button.
+
+### teamButton1 [or 2 or 3]
+_Declarers(s) [or Opponent(s) or Separate]_
+
+This button adds or removes the player clicking it to the designated team. It appears when "variableScore" of [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) is set to a value other than 1. Pressing the button removes the player from any other list and adds them to the list controlled by the button. For button 1 (declarer), the most recent person to press the button becomes the Declarer. That is indicated on the Declarer widget, if visible, and on the list by adding dashes before and after the player's name.
+
+This series of buttons has visually replaced the small square buttons with letters that was used to indicate variable partnerships. Those buttons still exist, but are hidden, as the they are used in scoring many variable partnership games. The teamButton 1/2/3 is simply an improved way to display which players are on which teams.
+
+Whenever the recall and shuffle button is pressed, all players are added to the Opponent(s) list. In most games with variable partnerships, there will only be two teams and players should divide themselves between the Declarer(s) list and the Opponent(s) list. However, as an option for some games (such as 3-player Slovenian Tarok), a teamButton3 (Separate) is available when each player is scoring individually. In that case, usually one player should still be in the Declarer list, but other players should move from the Opponent list to the Separate list.
 
 ### transferScoreButton
 _Transfer Score_
