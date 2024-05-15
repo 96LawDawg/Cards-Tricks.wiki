@@ -137,7 +137,7 @@ This button recalls and shuffles all cards that are part of the game being playe
 4. Sets the `currentRound` property on the main scoreboard to the next value (if appropriate for the game) and also resets the `currentRound` property of the temporary scoreboard to 0.
 5. Erases any cloned cards being displayed as a result of pressing the `Show Hand` button.
 
-Note: This button does not use the VTT standard way of recalling. It `CALL`s the `cardsSetupRoutine` on the [deckOptions](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#deckoptions) widget. This uses a series of `SELECT` and `MOVE` functions to move cards and decks around. While this is overly complicated, doing it the traditional way takes a very long time because it would process all cards in the room. This method saves a lot of time by only moving cards actually being used by the current pre-set.
+There is an option to configure how the cards are shuffled in [_settingsDecksArray_](https://github.com/96LawDawg/Cards-Tricks/wiki/Game-Pre-Sets#settingsdecksarray) by setting the "shuffleType" property. When set to 1, cards are shuffled normally (randomly). Setting it to a higher number will collect all the cards in the groups they are in: from the hand, various holders on the board, and from any place on the board not in a holder. This is done to keep runs or suits of cards played in tricks together as much as possible. Then the cards are handled based on the shuffle method setting. A value of 2 cuts the cards one time, 3 will make a few (randomized number) large cuts (of random size), and 4 will make several smaller cuts. 
 
 ### scoreButton
 _Add Card Points_
