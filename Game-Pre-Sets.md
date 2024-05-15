@@ -25,6 +25,31 @@ There are a few unimportant properties on some game pre-sets that are used only 
 | 4      |hearts   | yellow/hexagons| hearts | swords  | shields | hearts   |
 | 5      |         | black/triangles|        |         |         | trumps   |
 
+### contractArray
+**Optional**. Works with the [contractButton](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#contractbutton). The object should look like the following example from Color Whist:
+
+```
+ "contractArray": {
+    "1": [
+      "Together 8",
+      "#e3f0d6",
+      "Yes: 7 (+3)\\a All: 30\\a No: -10 (-3)"
+    ],
+    "2": [
+      "Together 9",
+      "#e3f0d6",
+      "Yes: 10 (+3)\\a All: 30\\a No: -13 (-3)"
+    ],
+    "3": [
+      "Solo 6",
+      "#fcf2c7",
+      "Yes: 12,15,18\\a No Dec: -15 (-3)\\a No Opp : 10 (+2)"
+    ]
+  }
+```
+The "1", "2", "3", field can be any alphanumeric value. It gets written onto the "contractType" widget as the property "auctionType" that can be used on the game widget to handle whatever is needed for that type of contract or bid. The array within each field first contains the text that will appear on the button (e.g., "Together 8"). The next value is the background color of the button. The last value is text that will appear to the right of the button when the player hovers over it.
+
+When one of the contract buttons is pressed, it sets the text and background color on the "contractType" widget to what was selected. The border on the "contractType" widget changes to reflect the color of the player pressing the button.
 
 ### customFaceCount
 **Optional**. For games that use the [trump indicator](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#trump) widget, this sets the limit on the number of `faces` (but they are not actually faces in the way that VTT implements faces). Each face is created using the [_deckSuitsColor_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitscolor), [_deckSuitsImage_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitsimage), and [_deckSuitsText_](https://github.com/96LawDawg/Cards-Tricks/wiki/Cards-and-Decks#decksuitstext) properties of the active deck. The number in the `customFaceCount` property is the upper boundary on the items used in those array properties. For example, the default value is 6. That corresponds to the following that will be displayed on the trump widget each time it is clicked:
@@ -39,6 +64,9 @@ There are a few unimportant properties on some game pre-sets that are used only 
 | 5 |"No Trump"|
 
 Note that this only affects what is displayed on the trump widget when clicked. Through the bidding system widgets, players could display information that is not available just by clicking on it.
+
+### dealCount
+**Optional**. Should be set to a scalar value or an array. This works in connection with the [Deal](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton) button. When set to a scalar value, cards are dealt in the amount specified to each seat in turn. For example, 5. When set to an array value, cards will be dealt in groups of each size in turn. For example, each player gets 4 cards, then 5, then 4.
 
 ### dealLimit
 **Optional**. Should be set to a whole number or null. This works in connection with the [Deal](https://github.com/96LawDawg/Cards-Tricks/wiki/Buttons#dealbutton) button. When set to a number, pressing the deal button will not deal any more cards to players that already have the number of cards set in the value. Other players will be dealt cards up to that number. For example, in Truco 3 cards are dealt to players that do not already have 3 cards.
